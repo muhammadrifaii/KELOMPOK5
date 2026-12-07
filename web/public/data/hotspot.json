@@ -1,0 +1,812 @@
+[
+    {
+        "tanggal": "2025-12-28",
+        "kode": "11.01",
+        "kabupaten": "Kabupaten Aceh Selatan",
+        "provinsi": "Aceh",
+        "lat": 3.2548,
+        "lon": 97.17411,
+        "jumlah": 1,
+        "total_frp": 38.75
+    },
+    {
+        "tanggal": "2025-12-17",
+        "kode": "11.06",
+        "kabupaten": "Kabupaten Aceh Besar",
+        "provinsi": "Aceh",
+        "lat": 5.29734,
+        "lon": 95.61087,
+        "jumlah": 1,
+        "total_frp": 62.43
+    },
+    {
+        "tanggal": "2025-12-17",
+        "kode": "11.13",
+        "kabupaten": "Kabupaten Gayo Lues",
+        "provinsi": "Aceh",
+        "lat": 3.99347,
+        "lon": 97.3245,
+        "jumlah": 1,
+        "total_frp": 58.23
+    },
+    {
+        "tanggal": "2025-12-09",
+        "kode": "11.14",
+        "kabupaten": "Kabupaten Aceh Jaya",
+        "provinsi": "Aceh",
+        "lat": 4.62413,
+        "lon": 95.61681,
+        "jumlah": 1,
+        "total_frp": 79.26
+    },
+    {
+        "tanggal": "2025-12-06",
+        "kode": "11.18",
+        "kabupaten": "Kabupaten Pidie Jaya",
+        "provinsi": "Aceh",
+        "lat": 5.2289,
+        "lon": 96.24476,
+        "jumlah": 1,
+        "total_frp": 71.43
+    },
+    {
+        "tanggal": "2025-12-26",
+        "kode": "12.01",
+        "kabupaten": "Kabupaten Tapanuli Tengah",
+        "provinsi": "Sumatera Utara",
+        "lat": 1.68469,
+        "lon": 98.82772,
+        "jumlah": 1,
+        "total_frp": 6.82
+    },
+    {
+        "tanggal": "2025-12-16",
+        "kode": "12.12",
+        "kabupaten": "Kabupaten Toba",
+        "provinsi": "Sumatera Utara",
+        "lat": 2.3318,
+        "lon": 99.05102,
+        "jumlah": 1,
+        "total_frp": 105.62
+    },
+    {
+        "tanggal": "2025-12-18",
+        "kode": "12.15",
+        "kabupaten": "Kabupaten Pakpak Bharat",
+        "provinsi": "Sumatera Utara",
+        "lat": 2.54105,
+        "lon": 98.32259,
+        "jumlah": 1,
+        "total_frp": 107.02
+    },
+    {
+        "tanggal": "2025-12-04",
+        "kode": "13.09",
+        "kabupaten": "Kabupaten Kepulauan Mentawai",
+        "provinsi": "Sumatera Barat",
+        "lat": -2.05416,
+        "lon": 99.58047,
+        "jumlah": 1,
+        "total_frp": 94.18
+    },
+    {
+        "tanggal": "2025-12-02",
+        "kode": "13.10",
+        "kabupaten": "Kabupaten Dharmasraya",
+        "provinsi": "Sumatera Barat",
+        "lat": -0.95299,
+        "lon": 101.49411,
+        "jumlah": 1,
+        "total_frp": 93.76
+    },
+    {
+        "tanggal": "2025-12-06",
+        "kode": "13.10",
+        "kabupaten": "Kabupaten Dharmasraya",
+        "provinsi": "Sumatera Barat",
+        "lat": -0.95299,
+        "lon": 101.49411,
+        "jumlah": 1,
+        "total_frp": 15.38
+    },
+    {
+        "tanggal": "2025-12-09",
+        "kode": "13.10",
+        "kabupaten": "Kabupaten Dharmasraya",
+        "provinsi": "Sumatera Barat",
+        "lat": -0.95299,
+        "lon": 101.49411,
+        "jumlah": 1,
+        "total_frp": 94.83
+    },
+    {
+        "tanggal": "2025-12-12",
+        "kode": "14.01",
+        "kabupaten": "Kabupaten Kampar",
+        "provinsi": "Riau",
+        "lat": 0.31389,
+        "lon": 101.01799,
+        "jumlah": 1,
+        "total_frp": 60.77
+    },
+    {
+        "tanggal": "2025-12-24",
+        "kode": "14.01",
+        "kabupaten": "Kabupaten Kampar",
+        "provinsi": "Riau",
+        "lat": 0.31389,
+        "lon": 101.01799,
+        "jumlah": 1,
+        "total_frp": 101.38
+    },
+    {
+        "tanggal": "2025-12-27",
+        "kode": "14.01",
+        "kabupaten": "Kabupaten Kampar",
+        "provinsi": "Riau",
+        "lat": 0.31389,
+        "lon": 101.01799,
+        "jumlah": 1,
+        "total_frp": 103.25
+    },
+    {
+        "tanggal": "2025-12-27",
+        "kode": "14.02",
+        "kabupaten": "Kabupaten Indragiri Hulu",
+        "provinsi": "Riau",
+        "lat": -0.393,
+        "lon": 102.43757,
+        "jumlah": 1,
+        "total_frp": 112.74
+    },
+    {
+        "tanggal": "2025-12-30",
+        "kode": "14.02",
+        "kabupaten": "Kabupaten Indragiri Hulu",
+        "provinsi": "Riau",
+        "lat": -0.393,
+        "lon": 102.43757,
+        "jumlah": 1,
+        "total_frp": 115.24
+    },
+    {
+        "tanggal": "2025-12-11",
+        "kode": "14.03",
+        "kabupaten": "Kabupaten Bengkalis",
+        "provinsi": "Riau",
+        "lat": 1.47319,
+        "lon": 102.11334,
+        "jumlah": 1,
+        "total_frp": 47.12
+    },
+    {
+        "tanggal": "2025-12-14",
+        "kode": "14.03",
+        "kabupaten": "Kabupaten Bengkalis",
+        "provinsi": "Riau",
+        "lat": 1.47319,
+        "lon": 102.11334,
+        "jumlah": 1,
+        "total_frp": 83.31
+    },
+    {
+        "tanggal": "2025-12-21",
+        "kode": "14.03",
+        "kabupaten": "Kabupaten Bengkalis",
+        "provinsi": "Riau",
+        "lat": 1.47319,
+        "lon": 102.11334,
+        "jumlah": 1,
+        "total_frp": 92.49
+    },
+    {
+        "tanggal": "2025-12-23",
+        "kode": "14.03",
+        "kabupaten": "Kabupaten Bengkalis",
+        "provinsi": "Riau",
+        "lat": 1.47319,
+        "lon": 102.11334,
+        "jumlah": 1,
+        "total_frp": 109.33
+    },
+    {
+        "tanggal": "2025-12-27",
+        "kode": "14.03",
+        "kabupaten": "Kabupaten Bengkalis",
+        "provinsi": "Riau",
+        "lat": 1.47319,
+        "lon": 102.11334,
+        "jumlah": 1,
+        "total_frp": 74.83
+    },
+    {
+        "tanggal": "2025-12-21",
+        "kode": "14.04",
+        "kabupaten": "Kabupaten Indragiri Hilir",
+        "provinsi": "Riau",
+        "lat": -0.31519,
+        "lon": 103.15785,
+        "jumlah": 1,
+        "total_frp": 116.63
+    },
+    {
+        "tanggal": "2025-12-02",
+        "kode": "14.05",
+        "kabupaten": "Kabupaten Pelalawan",
+        "provinsi": "Riau",
+        "lat": 0.38379,
+        "lon": 101.84196,
+        "jumlah": 2,
+        "total_frp": 100.24
+    },
+    {
+        "tanggal": "2025-12-15",
+        "kode": "14.05",
+        "kabupaten": "Kabupaten Pelalawan",
+        "provinsi": "Riau",
+        "lat": 0.38379,
+        "lon": 101.84196,
+        "jumlah": 1,
+        "total_frp": 103.5
+    },
+    {
+        "tanggal": "2025-12-18",
+        "kode": "14.05",
+        "kabupaten": "Kabupaten Pelalawan",
+        "provinsi": "Riau",
+        "lat": 0.38379,
+        "lon": 101.84196,
+        "jumlah": 1,
+        "total_frp": 118.2
+    },
+    {
+        "tanggal": "2025-12-24",
+        "kode": "14.05",
+        "kabupaten": "Kabupaten Pelalawan",
+        "provinsi": "Riau",
+        "lat": 0.38379,
+        "lon": 101.84196,
+        "jumlah": 1,
+        "total_frp": 64.46
+    },
+    {
+        "tanggal": "2025-12-27",
+        "kode": "14.05",
+        "kabupaten": "Kabupaten Pelalawan",
+        "provinsi": "Riau",
+        "lat": 0.38379,
+        "lon": 101.84196,
+        "jumlah": 1,
+        "total_frp": 19.8
+    },
+    {
+        "tanggal": "2025-12-12",
+        "kode": "14.06",
+        "kabupaten": "Kabupaten Rokan Hulu",
+        "provinsi": "Riau",
+        "lat": 0.89971,
+        "lon": 100.30741,
+        "jumlah": 1,
+        "total_frp": 27.31
+    },
+    {
+        "tanggal": "2025-12-25",
+        "kode": "14.06",
+        "kabupaten": "Kabupaten Rokan Hulu",
+        "provinsi": "Riau",
+        "lat": 0.89971,
+        "lon": 100.30741,
+        "jumlah": 1,
+        "total_frp": 118.93
+    },
+    {
+        "tanggal": "2025-12-18",
+        "kode": "14.07",
+        "kabupaten": "Kabupaten Rokan Hilir",
+        "provinsi": "Riau",
+        "lat": 2.09949,
+        "lon": 100.81765,
+        "jumlah": 1,
+        "total_frp": 117.62
+    },
+    {
+        "tanggal": "2025-12-24",
+        "kode": "14.07",
+        "kabupaten": "Kabupaten Rokan Hilir",
+        "provinsi": "Riau",
+        "lat": 2.09949,
+        "lon": 100.81765,
+        "jumlah": 1,
+        "total_frp": 90.37
+    },
+    {
+        "tanggal": "2025-12-17",
+        "kode": "14.08",
+        "kabupaten": "Kabupaten Siak",
+        "provinsi": "Riau",
+        "lat": 0.80454,
+        "lon": 102.02032,
+        "jumlah": 1,
+        "total_frp": 86.78
+    },
+    {
+        "tanggal": "2025-12-19",
+        "kode": "14.08",
+        "kabupaten": "Kabupaten Siak",
+        "provinsi": "Riau",
+        "lat": 0.80454,
+        "lon": 102.02032,
+        "jumlah": 1,
+        "total_frp": 97.08
+    },
+    {
+        "tanggal": "2025-12-22",
+        "kode": "14.08",
+        "kabupaten": "Kabupaten Siak",
+        "provinsi": "Riau",
+        "lat": 0.80454,
+        "lon": 102.02032,
+        "jumlah": 1,
+        "total_frp": 9.19
+    },
+    {
+        "tanggal": "2025-12-27",
+        "kode": "14.09",
+        "kabupaten": "Kabupaten Kuantan Singingi",
+        "provinsi": "Riau",
+        "lat": -0.5053,
+        "lon": 101.53808,
+        "jumlah": 1,
+        "total_frp": 110.28
+    },
+    {
+        "tanggal": "2025-12-29",
+        "kode": "14.09",
+        "kabupaten": "Kabupaten Kuantan Singingi",
+        "provinsi": "Riau",
+        "lat": -0.5053,
+        "lon": 101.53808,
+        "jumlah": 1,
+        "total_frp": 58.09
+    },
+    {
+        "tanggal": "2025-12-11",
+        "kode": "15.01",
+        "kabupaten": "Kabupaten Kerinci",
+        "provinsi": "Jambi",
+        "lat": -2.05736,
+        "lon": 101.38847,
+        "jumlah": 1,
+        "total_frp": 67.23
+    },
+    {
+        "tanggal": "2025-12-07",
+        "kode": "15.03",
+        "kabupaten": "Kabupaten Sarolangun",
+        "provinsi": "Jambi",
+        "lat": -2.31322,
+        "lon": 102.75041,
+        "jumlah": 1,
+        "total_frp": 14.38
+    },
+    {
+        "tanggal": "2025-12-09",
+        "kode": "15.03",
+        "kabupaten": "Kabupaten Sarolangun",
+        "provinsi": "Jambi",
+        "lat": -2.31322,
+        "lon": 102.75041,
+        "jumlah": 1,
+        "total_frp": 15.74
+    },
+    {
+        "tanggal": "2025-12-22",
+        "kode": "15.04",
+        "kabupaten": "Kabupaten Batanghari",
+        "provinsi": "Jambi",
+        "lat": -1.69361,
+        "lon": 103.273,
+        "jumlah": 1,
+        "total_frp": 49.73
+    },
+    {
+        "tanggal": "2025-12-05",
+        "kode": "15.05",
+        "kabupaten": "Kabupaten Muaro Jambi",
+        "provinsi": "Jambi",
+        "lat": -1.44825,
+        "lon": 103.5155,
+        "jumlah": 1,
+        "total_frp": 85.56
+    },
+    {
+        "tanggal": "2025-12-29",
+        "kode": "15.06",
+        "kabupaten": "Kabupaten Tanjung Jabung Barat",
+        "provinsi": "Jambi",
+        "lat": -0.8267,
+        "lon": 103.46121,
+        "jumlah": 1,
+        "total_frp": 20.13
+    },
+    {
+        "tanggal": "2025-12-31",
+        "kode": "15.06",
+        "kabupaten": "Kabupaten Tanjung Jabung Barat",
+        "provinsi": "Jambi",
+        "lat": -0.8267,
+        "lon": 103.46121,
+        "jumlah": 1,
+        "total_frp": 39.02
+    },
+    {
+        "tanggal": "2025-12-10",
+        "kode": "15.07",
+        "kabupaten": "Kabupaten Tanjung Jabung Timur",
+        "provinsi": "Jambi",
+        "lat": -1.20623,
+        "lon": 103.79043,
+        "jumlah": 1,
+        "total_frp": 58.13
+    },
+    {
+        "tanggal": "2025-12-19",
+        "kode": "15.07",
+        "kabupaten": "Kabupaten Tanjung Jabung Timur",
+        "provinsi": "Jambi",
+        "lat": -1.20623,
+        "lon": 103.79043,
+        "jumlah": 1,
+        "total_frp": 41.78
+    },
+    {
+        "tanggal": "2025-12-25",
+        "kode": "15.07",
+        "kabupaten": "Kabupaten Tanjung Jabung Timur",
+        "provinsi": "Jambi",
+        "lat": -1.20623,
+        "lon": 103.79043,
+        "jumlah": 1,
+        "total_frp": 93.06
+    },
+    {
+        "tanggal": "2025-12-31",
+        "kode": "15.08",
+        "kabupaten": "Kabupaten Bungo",
+        "provinsi": "Jambi",
+        "lat": -1.51632,
+        "lon": 102.11869,
+        "jumlah": 1,
+        "total_frp": 7.17
+    },
+    {
+        "tanggal": "2025-12-06",
+        "kode": "15.09",
+        "kabupaten": "Kabupaten Tebo",
+        "provinsi": "Jambi",
+        "lat": -1.46622,
+        "lon": 102.35828,
+        "jumlah": 1,
+        "total_frp": 102.04
+    },
+    {
+        "tanggal": "2025-12-15",
+        "kode": "15.09",
+        "kabupaten": "Kabupaten Tebo",
+        "provinsi": "Jambi",
+        "lat": -1.46622,
+        "lon": 102.35828,
+        "jumlah": 2,
+        "total_frp": 110.17
+    },
+    {
+        "tanggal": "2025-12-02",
+        "kode": "16.01",
+        "kabupaten": "Kabupaten Ogan Komering Ulu",
+        "provinsi": "Sumatera Selatan",
+        "lat": -4.16571,
+        "lon": 104.19777,
+        "jumlah": 1,
+        "total_frp": 36.78
+    },
+    {
+        "tanggal": "2025-12-24",
+        "kode": "16.01",
+        "kabupaten": "Kabupaten Ogan Komering Ulu",
+        "provinsi": "Sumatera Selatan",
+        "lat": -4.16571,
+        "lon": 104.19777,
+        "jumlah": 1,
+        "total_frp": 107.13
+    },
+    {
+        "tanggal": "2025-12-25",
+        "kode": "16.01",
+        "kabupaten": "Kabupaten Ogan Komering Ulu",
+        "provinsi": "Sumatera Selatan",
+        "lat": -4.16571,
+        "lon": 104.19777,
+        "jumlah": 1,
+        "total_frp": 71.75
+    },
+    {
+        "tanggal": "2025-12-18",
+        "kode": "16.02",
+        "kabupaten": "Kabupaten Ogan Komering Ilir",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.41165,
+        "lon": 104.82302,
+        "jumlah": 1,
+        "total_frp": 87.47
+    },
+    {
+        "tanggal": "2025-12-05",
+        "kode": "16.03",
+        "kabupaten": "Kabupaten Muara Enim",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.65563,
+        "lon": 103.777,
+        "jumlah": 1,
+        "total_frp": 96.66
+    },
+    {
+        "tanggal": "2025-12-05",
+        "kode": "16.05",
+        "kabupaten": "Kabupaten Musi Rawas",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.24351,
+        "lon": 103.01159,
+        "jumlah": 1,
+        "total_frp": 90.0
+    },
+    {
+        "tanggal": "2025-12-10",
+        "kode": "16.05",
+        "kabupaten": "Kabupaten Musi Rawas",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.24351,
+        "lon": 103.01159,
+        "jumlah": 1,
+        "total_frp": 70.19
+    },
+    {
+        "tanggal": "2025-12-18",
+        "kode": "16.06",
+        "kabupaten": "Kabupaten Musi Banyuasin",
+        "provinsi": "Sumatera Selatan",
+        "lat": -2.88884,
+        "lon": 103.84023,
+        "jumlah": 1,
+        "total_frp": 16.29
+    },
+    {
+        "tanggal": "2025-12-21",
+        "kode": "16.06",
+        "kabupaten": "Kabupaten Musi Banyuasin",
+        "provinsi": "Sumatera Selatan",
+        "lat": -2.88884,
+        "lon": 103.84023,
+        "jumlah": 1,
+        "total_frp": 99.93
+    },
+    {
+        "tanggal": "2025-12-04",
+        "kode": "16.07",
+        "kabupaten": "Kabupaten Banyuasin",
+        "provinsi": "Sumatera Selatan",
+        "lat": -2.91681,
+        "lon": 104.40664,
+        "jumlah": 1,
+        "total_frp": 22.79
+    },
+    {
+        "tanggal": "2025-12-21",
+        "kode": "16.07",
+        "kabupaten": "Kabupaten Banyuasin",
+        "provinsi": "Sumatera Selatan",
+        "lat": -2.91681,
+        "lon": 104.40664,
+        "jumlah": 1,
+        "total_frp": 93.56
+    },
+    {
+        "tanggal": "2025-12-02",
+        "kode": "16.08",
+        "kabupaten": "Kabupaten Ogan Komering Ulu Timur",
+        "provinsi": "Sumatera Selatan",
+        "lat": -4.36878,
+        "lon": 104.35845,
+        "jumlah": 1,
+        "total_frp": 33.72
+    },
+    {
+        "tanggal": "2025-12-06",
+        "kode": "16.08",
+        "kabupaten": "Kabupaten Ogan Komering Ulu Timur",
+        "provinsi": "Sumatera Selatan",
+        "lat": -4.36878,
+        "lon": 104.35845,
+        "jumlah": 1,
+        "total_frp": 52.53
+    },
+    {
+        "tanggal": "2025-12-11",
+        "kode": "16.08",
+        "kabupaten": "Kabupaten Ogan Komering Ulu Timur",
+        "provinsi": "Sumatera Selatan",
+        "lat": -4.36878,
+        "lon": 104.35845,
+        "jumlah": 1,
+        "total_frp": 40.6
+    },
+    {
+        "tanggal": "2025-12-13",
+        "kode": "16.08",
+        "kabupaten": "Kabupaten Ogan Komering Ulu Timur",
+        "provinsi": "Sumatera Selatan",
+        "lat": -4.36878,
+        "lon": 104.35845,
+        "jumlah": 1,
+        "total_frp": 99.34
+    },
+    {
+        "tanggal": "2025-12-02",
+        "kode": "16.10",
+        "kabupaten": "Kabupaten Ogan Ilir",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.26058,
+        "lon": 104.65254,
+        "jumlah": 1,
+        "total_frp": 112.68
+    },
+    {
+        "tanggal": "2025-12-19",
+        "kode": "16.10",
+        "kabupaten": "Kabupaten Ogan Ilir",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.26058,
+        "lon": 104.65254,
+        "jumlah": 1,
+        "total_frp": 107.4
+    },
+    {
+        "tanggal": "2025-12-30",
+        "kode": "16.10",
+        "kabupaten": "Kabupaten Ogan Ilir",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.26058,
+        "lon": 104.65254,
+        "jumlah": 1,
+        "total_frp": 84.66
+    },
+    {
+        "tanggal": "2025-12-06",
+        "kode": "16.11",
+        "kabupaten": "Kabupaten Empat Lawang",
+        "provinsi": "Sumatera Selatan",
+        "lat": -3.60984,
+        "lon": 103.10276,
+        "jumlah": 1,
+        "total_frp": 51.3
+    },
+    {
+        "tanggal": "2025-12-21",
+        "kode": "16.13",
+        "kabupaten": "Kabupaten Musi Rawas Utara",
+        "provinsi": "Sumatera Selatan",
+        "lat": -2.73469,
+        "lon": 102.90113,
+        "jumlah": 1,
+        "total_frp": 20.62
+    },
+    {
+        "tanggal": "2025-12-23",
+        "kode": "16.13",
+        "kabupaten": "Kabupaten Musi Rawas Utara",
+        "provinsi": "Sumatera Selatan",
+        "lat": -2.73469,
+        "lon": 102.90113,
+        "jumlah": 1,
+        "total_frp": 68.42
+    },
+    {
+        "tanggal": "2025-12-19",
+        "kode": "17.02",
+        "kabupaten": "Kabupaten Rejang Lebong",
+        "provinsi": "Bengkulu",
+        "lat": -3.47796,
+        "lon": 102.53189,
+        "jumlah": 1,
+        "total_frp": 40.84
+    },
+    {
+        "tanggal": "2025-12-30",
+        "kode": "17.02",
+        "kabupaten": "Kabupaten Rejang Lebong",
+        "provinsi": "Bengkulu",
+        "lat": -3.47796,
+        "lon": 102.53189,
+        "jumlah": 1,
+        "total_frp": 32.6
+    },
+    {
+        "tanggal": "2025-12-02",
+        "kode": "17.08",
+        "kabupaten": "Kabupaten Kepahiang",
+        "provinsi": "Bengkulu",
+        "lat": -3.62511,
+        "lon": 102.55634,
+        "jumlah": 1,
+        "total_frp": 83.54
+    },
+    {
+        "tanggal": "2025-12-08",
+        "kode": "18.04",
+        "kabupaten": "Kabupaten Lampung Barat",
+        "provinsi": "Lampung",
+        "lat": -5.01898,
+        "lon": 104.06076,
+        "jumlah": 1,
+        "total_frp": 95.63
+    },
+    {
+        "tanggal": "2025-12-29",
+        "kode": "18.07",
+        "kabupaten": "Kabupaten Lampung Timur",
+        "provinsi": "Lampung",
+        "lat": -5.04818,
+        "lon": 105.52826,
+        "jumlah": 1,
+        "total_frp": 39.83
+    },
+    {
+        "tanggal": "2025-12-30",
+        "kode": "18.09",
+        "kabupaten": "Kabupaten Pesawaran",
+        "provinsi": "Lampung",
+        "lat": -5.39753,
+        "lon": 105.07011,
+        "jumlah": 1,
+        "total_frp": 67.96
+    },
+    {
+        "tanggal": "2025-12-31",
+        "kode": "18.12",
+        "kabupaten": "Kabupaten Tulang Bawang Barat",
+        "provinsi": "Lampung",
+        "lat": -4.49941,
+        "lon": 105.1199,
+        "jumlah": 1,
+        "total_frp": 79.77
+    },
+    {
+        "tanggal": "2025-12-18",
+        "kode": "19.01",
+        "kabupaten": "Kabupaten Bangka",
+        "provinsi": "Kepulauan Bangka Belitung",
+        "lat": -1.88731,
+        "lon": 106.10483,
+        "jumlah": 1,
+        "total_frp": 30.62
+    },
+    {
+        "tanggal": "2025-12-10",
+        "kode": "21.02",
+        "kabupaten": "Kabupaten Karimun",
+        "provinsi": "Kepulauan Riau",
+        "lat": 1.03298,
+        "lon": 103.37578,
+        "jumlah": 1,
+        "total_frp": 110.01
+    },
+    {
+        "tanggal": "2025-12-31",
+        "kode": "21.03",
+        "kabupaten": "Kabupaten Natuna",
+        "provinsi": "Kepulauan Riau",
+        "lat": 3.92344,
+        "lon": 108.33693,
+        "jumlah": 1,
+        "total_frp": 82.53
+    }
+]

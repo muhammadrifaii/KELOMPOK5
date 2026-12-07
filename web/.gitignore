@@ -1,0 +1,21 @@
+# Dependensi
+node_modules/
+
+# Hasil build
+dist/
+dist-ssr/
+
+# Log & lingkungan lokal
+*.log
+.env
+.env.local
+.env.*.local
+
+# Data mentah besar (sudah diolah ke public/data/*.json)
+*.xlsx
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
