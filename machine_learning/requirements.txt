@@ -1,0 +1,10 @@
+autogluon.timeseries>=1.2,<1.7
+pandas>=2.2,<3.0
+numpy>=1.26,<2.5
+openpyxl
+pyarrow
+matplotlib
+ipykernel
+ipython
+nbformat
+nbclient

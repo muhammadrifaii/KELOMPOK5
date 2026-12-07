@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+machine_learning/.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AutoGluon trained model artifacts (large binary checkpoints)
+AutogluonModels/
+autogluon_models/
+machine_learning/autogluon_models/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
