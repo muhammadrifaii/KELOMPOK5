@@ -1,0 +1,18 @@
+{
+  "source_file": "data\\dataset_cuaca_sumatra_2020_2025.xlsx",
+  "source_rows": 263040,
+  "source_cols": 14,
+  "source_date_min": "2020-01-01",
+  "source_date_max": "2025-12-31",
+  "processed_file": "data\\processed\\dataset_sumatra_master.csv",
+  "processed_rows": 149520,
+  "processed_cols": 21,
+  "processed_date_min": "2022-08-04",
+  "processed_date_max": "2025-12-31",
+  "days_per_region": 1246,
+  "num_regions": 120,
+  "num_provinces": 10,
+  "note_missing_cities": "34 Kota administratif di Sumatra tidak terdapat pada dataset sumber; hanya 120 Kabupaten yang tersedia.",
+  "note_pm25_cutoff": "Baris sebelum 2022-08-04 disaring pada output olahan karena nilai pm25 konstan (backward-fill).",
+  "note_wind_convention": "arah_angin_dari adalah arah asal datangnya angin (meteorologi); arah_asap_ke = (arah_angin_dari + 180) % 360 adalah estimasi arah tujuan pergerakan angin/asap permukaan."
+}

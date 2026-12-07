@@ -1,0 +1,841 @@
+kode_wilayah,kabupaten,provinsi,latitude,longitude,tanggal,ws_ms,arah_angin_dari,arah_asap_ke,arah_mata_angin_asap,u_wind_pred,v_wind_pred
+11.01,Kabupaten Aceh Selatan,Aceh,3.254802,97.174112,2026-01-01,2.7249,255.79,75.79,Timur,1.8905,0.4786
+11.01,Kabupaten Aceh Selatan,Aceh,3.254802,97.174112,2026-01-02,2.6628,259.77,79.77,Timur,2.4407,0.4407
+11.01,Kabupaten Aceh Selatan,Aceh,3.254802,97.174112,2026-01-03,2.6978,254.89,74.89,Timur,1.6563,0.4473
+11.01,Kabupaten Aceh Selatan,Aceh,3.254802,97.174112,2026-01-04,2.6932,255.76,75.76,Timur,1.5446,0.3919
+11.01,Kabupaten Aceh Selatan,Aceh,3.254802,97.174112,2026-01-05,2.6985,244.28,64.28,Timur Laut,1.3663,0.6582
+11.01,Kabupaten Aceh Selatan,Aceh,3.254802,97.174112,2026-01-06,2.6544,256.72,76.72,Timur,2.0076,0.4738
+11.01,Kabupaten Aceh Selatan,Aceh,3.254802,97.174112,2026-01-07,2.6683,257.05,77.05,Timur,1.7739,0.4079
+11.02,Kabupaten Aceh Tenggara,Aceh,3.47336,97.819243,2026-01-01,1.5596,249.48,69.48,Timur,1.096,0.4102
+11.02,Kabupaten Aceh Tenggara,Aceh,3.47336,97.819243,2026-01-02,1.5703,242.06,62.06,Timur Laut,0.9555,0.5069
+11.02,Kabupaten Aceh Tenggara,Aceh,3.47336,97.819243,2026-01-03,1.5971,223.27,43.27,Timur Laut,0.4694,0.4986
+11.02,Kabupaten Aceh Tenggara,Aceh,3.47336,97.819243,2026-01-04,1.591,220.4,40.4,Timur Laut,0.3291,0.3866
+11.02,Kabupaten Aceh Tenggara,Aceh,3.47336,97.819243,2026-01-05,1.5894,242.08,62.08,Timur Laut,0.7868,0.4169
+11.02,Kabupaten Aceh Tenggara,Aceh,3.47336,97.819243,2026-01-06,1.5991,237.79,57.79,Timur Laut,0.6418,0.4042
+11.02,Kabupaten Aceh Tenggara,Aceh,3.47336,97.819243,2026-01-07,1.5736,237.82,57.82,Timur Laut,0.7294,0.459
+11.03,Kabupaten Aceh Timur,Aceh,4.932737,97.783844,2026-01-01,3.5539,312.15,132.15,Tenggara,1.91,-1.7291
+11.03,Kabupaten Aceh Timur,Aceh,4.932737,97.783844,2026-01-02,3.5383,312.24,132.24,Tenggara,1.836,-1.6673
+11.03,Kabupaten Aceh Timur,Aceh,4.932737,97.783844,2026-01-03,3.5582,330.98,150.98,Tenggara,1.0264,-1.8505
+11.03,Kabupaten Aceh Timur,Aceh,4.932737,97.783844,2026-01-04,3.6414,323.31,143.31,Tenggara,1.1587,-1.5553
+11.03,Kabupaten Aceh Timur,Aceh,4.932737,97.783844,2026-01-05,3.6052,327.18,147.18,Tenggara,0.8965,-1.3903
+11.03,Kabupaten Aceh Timur,Aceh,4.932737,97.783844,2026-01-06,3.5258,308.08,128.08,Tenggara,1.8798,-1.4727
+11.03,Kabupaten Aceh Timur,Aceh,4.932737,97.783844,2026-01-07,3.6212,307.2,127.2,Tenggara,1.9325,-1.4671
+11.04,Kabupaten Aceh Tengah,Aceh,4.622057,96.845668,2026-01-01,2.5875,318.05,138.05,Tenggara,1.0484,-1.1666
+11.04,Kabupaten Aceh Tengah,Aceh,4.622057,96.845668,2026-01-02,2.6128,331.91,151.91,Tenggara,0.5286,-0.9904
+11.04,Kabupaten Aceh Tengah,Aceh,4.622057,96.845668,2026-01-03,2.645,339.26,159.26,Selatan,0.3772,-0.9962
+11.04,Kabupaten Aceh Tengah,Aceh,4.622057,96.845668,2026-01-04,2.6251,326.31,146.31,Tenggara,0.5701,-0.8552
+11.04,Kabupaten Aceh Tengah,Aceh,4.622057,96.845668,2026-01-05,2.6042,332.77,152.77,Tenggara,0.4868,-0.9461
+11.04,Kabupaten Aceh Tengah,Aceh,4.622057,96.845668,2026-01-06,2.6026,311.17,131.17,Tenggara,1.0129,-0.8858
+11.04,Kabupaten Aceh Tengah,Aceh,4.622057,96.845668,2026-01-07,2.5932,300.64,120.64,Tenggara,1.4088,-0.8345
+11.05,Kabupaten Aceh Barat,Aceh,4.15301,96.131441,2026-01-01,3.187,35.56,215.56,Barat Daya,-1.5812,-2.2119
+11.05,Kabupaten Aceh Barat,Aceh,4.15301,96.131441,2026-01-02,3.222,41.89,221.89,Barat Daya,-1.883,-2.0994
+11.05,Kabupaten Aceh Barat,Aceh,4.15301,96.131441,2026-01-03,3.2138,44.85,224.85,Barat Daya,-1.8758,-1.8856
+11.05,Kabupaten Aceh Barat,Aceh,4.15301,96.131441,2026-01-04,3.1505,47.09,227.09,Barat Daya,-2.0913,-1.944
+11.05,Kabupaten Aceh Barat,Aceh,4.15301,96.131441,2026-01-05,3.2467,43.34,223.34,Barat Daya,-1.7937,-1.901
+11.05,Kabupaten Aceh Barat,Aceh,4.15301,96.131441,2026-01-06,3.2298,44.83,224.83,Barat Daya,-1.8745,-1.8855
+11.05,Kabupaten Aceh Barat,Aceh,4.15301,96.131441,2026-01-07,3.2314,41.88,221.88,Barat Daya,-1.6475,-1.8371
+11.06,Kabupaten Aceh Besar,Aceh,5.29734,95.610871,2026-01-01,2.3888,95.98,275.98,Barat,-1.7605,0.1846
+11.06,Kabupaten Aceh Besar,Aceh,5.29734,95.610871,2026-01-02,2.3418,98.22,278.22,Barat,-1.8637,0.2694
+11.06,Kabupaten Aceh Besar,Aceh,5.29734,95.610871,2026-01-03,2.4357,101.73,281.73,Barat,-1.7843,0.3706
+11.06,Kabupaten Aceh Besar,Aceh,5.29734,95.610871,2026-01-04,2.4395,102.43,282.43,Barat,-1.8039,0.3975
+11.06,Kabupaten Aceh Besar,Aceh,5.29734,95.610871,2026-01-05,2.4616,97.15,277.15,Barat,-1.7772,0.223
+11.06,Kabupaten Aceh Besar,Aceh,5.29734,95.610871,2026-01-06,2.4262,100.74,280.74,Barat,-1.7834,0.3383
+11.06,Kabupaten Aceh Besar,Aceh,5.29734,95.610871,2026-01-07,2.4157,99.39,279.39,Barat,-1.7446,0.2884
+11.07,Kabupaten Pidie,Aceh,5.3676,95.95788,2026-01-01,3.6462,331.95,151.95,Tenggara,0.5129,-0.9626
+11.07,Kabupaten Pidie,Aceh,5.3676,95.95788,2026-01-02,3.6566,52.14,232.14,Barat Daya,-0.9705,-0.7544
+11.07,Kabupaten Pidie,Aceh,5.3676,95.95788,2026-01-03,3.6157,67.92,247.92,Barat,-1.3675,-0.5547
+11.07,Kabupaten Pidie,Aceh,5.3676,95.95788,2026-01-04,3.6597,79.69,259.69,Barat,-1.0563,-0.1922
+11.07,Kabupaten Pidie,Aceh,5.3676,95.95788,2026-01-05,3.6839,78.15,258.15,Barat,-1.2872,-0.2701
+11.07,Kabupaten Pidie,Aceh,5.3676,95.95788,2026-01-06,3.8111,81.85,261.85,Barat,-0.4332,-0.062
+11.07,Kabupaten Pidie,Aceh,5.3676,95.95788,2026-01-07,3.6999,6.03,186.03,Selatan,-0.0641,-0.6073
+11.08,Kabupaten Aceh Utara,Aceh,5.075716,97.302624,2026-01-01,3.4746,341.13,161.13,Selatan,0.5363,-1.5692
+11.08,Kabupaten Aceh Utara,Aceh,5.075716,97.302624,2026-01-02,3.4362,11.64,191.64,Selatan,-0.24,-1.1647
+11.08,Kabupaten Aceh Utara,Aceh,5.075716,97.302624,2026-01-03,3.4725,51.36,231.36,Barat Daya,-0.8213,-0.6566
+11.08,Kabupaten Aceh Utara,Aceh,5.075716,97.302624,2026-01-04,3.4269,48.14,228.14,Barat Daya,-0.5576,-0.4996
+11.08,Kabupaten Aceh Utara,Aceh,5.075716,97.302624,2026-01-05,3.489,44.38,224.38,Barat Daya,-0.3604,-0.3683
+11.08,Kabupaten Aceh Utara,Aceh,5.075716,97.302624,2026-01-06,3.4054,22.15,202.15,Selatan,-0.0979,-0.2405
+11.08,Kabupaten Aceh Utara,Aceh,5.075716,97.302624,2026-01-07,3.5129,306.67,126.67,Tenggara,0.5241,-0.3902
+11.09,Kabupaten Simeulue,Aceh,2.461413,96.380377,2026-01-01,2.5097,323.23,143.23,Tenggara,0.7289,-0.9754
+11.09,Kabupaten Simeulue,Aceh,2.461413,96.380377,2026-01-02,2.5873,340.67,160.67,Selatan,0.205,-0.5846
+11.09,Kabupaten Simeulue,Aceh,2.461413,96.380377,2026-01-03,2.5714,357.95,177.95,Selatan,0.0276,-0.7732
+11.09,Kabupaten Simeulue,Aceh,2.461413,96.380377,2026-01-04,2.6198,348.65,168.65,Selatan,0.1137,-0.5666
+11.09,Kabupaten Simeulue,Aceh,2.461413,96.380377,2026-01-05,2.5768,347.07,167.07,Selatan,0.0818,-0.3564
+11.09,Kabupaten Simeulue,Aceh,2.461413,96.380377,2026-01-06,2.5702,342.68,162.68,Selatan,0.1443,-0.4628
+11.09,Kabupaten Simeulue,Aceh,2.461413,96.380377,2026-01-07,2.5558,319.78,139.78,Tenggara,0.4831,-0.5711
+11.10,Kabupaten Aceh Singkil,Aceh,2.271094,97.815325,2026-01-01,2.9566,5.17,185.17,Selatan,-0.208,-2.2982
+11.10,Kabupaten Aceh Singkil,Aceh,2.271094,97.815325,2026-01-02,3.0355,21.96,201.96,Selatan,-0.7042,-1.7465
+11.10,Kabupaten Aceh Singkil,Aceh,2.271094,97.815325,2026-01-03,3.0568,23.77,203.77,Barat Daya,-0.7386,-1.6769
+11.10,Kabupaten Aceh Singkil,Aceh,2.271094,97.815325,2026-01-04,3.0397,20.0,200.0,Selatan,-0.6326,-1.7382
+11.10,Kabupaten Aceh Singkil,Aceh,2.271094,97.815325,2026-01-05,3.0689,17.65,197.65,Selatan,-0.5516,-1.7337
+11.10,Kabupaten Aceh Singkil,Aceh,2.271094,97.815325,2026-01-06,3.0042,12.36,192.36,Selatan,-0.3548,-1.6191
+11.10,Kabupaten Aceh Singkil,Aceh,2.271094,97.815325,2026-01-07,3.084,12.63,192.63,Selatan,-0.4028,-1.7983
+11.11,Kabupaten Bireuen,Aceh,5.207565,96.726403,2026-01-01,4.1947,51.9,231.9,Barat Daya,-1.1023,-0.8644
+11.11,Kabupaten Bireuen,Aceh,5.207565,96.726403,2026-01-02,4.2759,73.4,253.4,Barat,-2.1666,-0.6461
+11.11,Kabupaten Bireuen,Aceh,5.207565,96.726403,2026-01-03,4.2447,80.03,260.03,Barat,-2.3011,-0.4043
+11.11,Kabupaten Bireuen,Aceh,5.207565,96.726403,2026-01-04,4.2742,83.53,263.53,Barat,-2.5054,-0.2841
+11.11,Kabupaten Bireuen,Aceh,5.207565,96.726403,2026-01-05,4.2423,79.67,259.67,Barat,-2.768,-0.5045
+11.11,Kabupaten Bireuen,Aceh,5.207565,96.726403,2026-01-06,4.2545,83.5,263.5,Barat,-1.9399,-0.2209
+11.11,Kabupaten Bireuen,Aceh,5.207565,96.726403,2026-01-07,4.381,66.38,246.38,Barat Daya,-1.5981,-0.6988
+11.12,Kabupaten Aceh Barat Daya,Aceh,3.739103,96.851505,2026-01-01,2.5163,351.65,171.65,Selatan,0.1698,-1.1564
+11.12,Kabupaten Aceh Barat Daya,Aceh,3.739103,96.851505,2026-01-02,2.5757,3.33,183.33,Selatan,-0.0559,-0.9608
+11.12,Kabupaten Aceh Barat Daya,Aceh,3.739103,96.851505,2026-01-03,2.5787,0.91,180.91,Selatan,-0.0129,-0.8146
+11.12,Kabupaten Aceh Barat Daya,Aceh,3.739103,96.851505,2026-01-04,2.5266,10.72,190.72,Selatan,-0.215,-1.1357
+11.12,Kabupaten Aceh Barat Daya,Aceh,3.739103,96.851505,2026-01-05,2.5486,343.93,163.93,Selatan,0.1746,-0.6061
+11.12,Kabupaten Aceh Barat Daya,Aceh,3.739103,96.851505,2026-01-06,2.5705,321.58,141.58,Tenggara,0.362,-0.4564
+11.12,Kabupaten Aceh Barat Daya,Aceh,3.739103,96.851505,2026-01-07,2.5337,338.0,158.0,Selatan,0.3567,-0.8828
+11.13,Kabupaten Gayo Lues,Aceh,3.993465,97.324502,2026-01-01,1.7971,175.95,355.95,Utara,-0.0798,1.1269
+11.13,Kabupaten Gayo Lues,Aceh,3.993465,97.324502,2026-01-02,1.8475,164.41,344.41,Utara,-0.2575,0.9232
+11.13,Kabupaten Gayo Lues,Aceh,3.993465,97.324502,2026-01-03,1.8438,167.52,347.52,Utara,-0.2032,0.9184
+11.13,Kabupaten Gayo Lues,Aceh,3.993465,97.324502,2026-01-04,1.8741,167.37,347.37,Utara,-0.1946,0.8686
+11.13,Kabupaten Gayo Lues,Aceh,3.993465,97.324502,2026-01-05,1.7938,175.71,355.71,Utara,-0.065,0.8656
+11.13,Kabupaten Gayo Lues,Aceh,3.993465,97.324502,2026-01-06,1.8218,201.22,21.22,Utara,0.2805,0.7226
+11.13,Kabupaten Gayo Lues,Aceh,3.993465,97.324502,2026-01-07,1.7902,207.78,27.78,Timur Laut,0.3688,0.7002
+11.14,Kabupaten Aceh Jaya,Aceh,4.624132,95.616812,2026-01-01,2.9487,113.77,293.77,Barat Laut,-2.3548,1.0369
+11.14,Kabupaten Aceh Jaya,Aceh,4.624132,95.616812,2026-01-02,2.9577,111.49,291.49,Barat,-2.3364,0.9199
+11.14,Kabupaten Aceh Jaya,Aceh,4.624132,95.616812,2026-01-03,2.9612,108.52,288.52,Barat,-2.2794,0.7634
+11.14,Kabupaten Aceh Jaya,Aceh,4.624132,95.616812,2026-01-04,2.9698,109.26,289.26,Barat,-2.4264,0.848
+11.14,Kabupaten Aceh Jaya,Aceh,4.624132,95.616812,2026-01-05,2.9252,105.72,285.72,Barat,-2.466,0.694
+11.14,Kabupaten Aceh Jaya,Aceh,4.624132,95.616812,2026-01-06,2.988,109.93,289.93,Barat,-2.279,0.8265
+11.14,Kabupaten Aceh Jaya,Aceh,4.624132,95.616812,2026-01-07,2.9533,112.1,292.1,Barat,-2.1446,0.8708
+11.15,Kabupaten Nagan Raya,Aceh,4.169427,96.324374,2026-01-01,2.9299,336.33,156.33,Tenggara,0.7851,-1.7913
+11.15,Kabupaten Nagan Raya,Aceh,4.169427,96.324374,2026-01-02,2.9127,343.06,163.06,Selatan,0.5241,-1.7204
+11.15,Kabupaten Nagan Raya,Aceh,4.169427,96.324374,2026-01-03,2.8011,355.19,175.19,Selatan,0.1397,-1.6601
+11.15,Kabupaten Nagan Raya,Aceh,4.169427,96.324374,2026-01-04,2.9255,337.59,157.59,Selatan,0.6507,-1.5778
+11.15,Kabupaten Nagan Raya,Aceh,4.169427,96.324374,2026-01-05,2.8274,343.15,163.15,Selatan,0.4836,-1.5971
+11.15,Kabupaten Nagan Raya,Aceh,4.169427,96.324374,2026-01-06,2.8944,357.33,177.33,Selatan,0.0619,-1.3253
+11.15,Kabupaten Nagan Raya,Aceh,4.169427,96.324374,2026-01-07,2.8511,326.59,146.59,Tenggara,0.9001,-1.3647
+11.16,Kabupaten Aceh Tamiang,Aceh,4.301276,98.045715,2026-01-01,3.2549,333.85,153.85,Tenggara,1.4789,-3.0121
+11.16,Kabupaten Aceh Tamiang,Aceh,4.301276,98.045715,2026-01-02,3.1669,333.04,153.04,Tenggara,1.4423,-2.8354
+11.16,Kabupaten Aceh Tamiang,Aceh,4.301276,98.045715,2026-01-03,3.1915,334.86,154.86,Tenggara,1.363,-2.9049
+11.16,Kabupaten Aceh Tamiang,Aceh,4.301276,98.045715,2026-01-04,3.2426,334.35,154.35,Tenggara,1.3599,-2.8325
+11.16,Kabupaten Aceh Tamiang,Aceh,4.301276,98.045715,2026-01-05,3.1946,340.95,160.95,Selatan,1.0,-2.8963
+11.16,Kabupaten Aceh Tamiang,Aceh,4.301276,98.045715,2026-01-06,3.144,325.93,145.93,Tenggara,1.7975,-2.6581
+11.16,Kabupaten Aceh Tamiang,Aceh,4.301276,98.045715,2026-01-07,3.1673,328.58,148.58,Tenggara,1.6804,-2.7509
+11.17,Kabupaten Bener Meriah,Aceh,4.702762,96.861953,2026-01-01,2.2256,11.55,191.55,Selatan,-0.3061,-1.4977
+11.17,Kabupaten Bener Meriah,Aceh,4.702762,96.861953,2026-01-02,2.328,31.64,211.64,Barat Daya,-0.9277,-1.5057
+11.17,Kabupaten Bener Meriah,Aceh,4.702762,96.861953,2026-01-03,2.3373,30.47,210.47,Barat Daya,-0.8531,-1.4498
+11.17,Kabupaten Bener Meriah,Aceh,4.702762,96.861953,2026-01-04,2.3883,28.82,208.82,Barat Daya,-0.7589,-1.3796
+11.17,Kabupaten Bener Meriah,Aceh,4.702762,96.861953,2026-01-05,2.3456,27.66,207.66,Barat Daya,-0.6955,-1.327
+11.17,Kabupaten Bener Meriah,Aceh,4.702762,96.861953,2026-01-06,2.3704,7.78,187.78,Selatan,-0.1827,-1.3376
+11.17,Kabupaten Bener Meriah,Aceh,4.702762,96.861953,2026-01-07,2.3725,356.18,176.18,Selatan,0.0855,-1.2816
+11.18,Kabupaten Pidie Jaya,Aceh,5.228899,96.244757,2026-01-01,2.9268,194.49,14.49,Utara,0.2282,0.8831
+11.18,Kabupaten Pidie Jaya,Aceh,5.228899,96.244757,2026-01-02,3.0168,142.74,322.74,Barat Laut,-0.7896,1.038
+11.18,Kabupaten Pidie Jaya,Aceh,5.228899,96.244757,2026-01-03,3.0123,132.01,312.01,Barat Laut,-0.9835,0.886
+11.18,Kabupaten Pidie Jaya,Aceh,5.228899,96.244757,2026-01-04,2.9979,147.92,327.92,Barat Laut,-0.6689,1.0672
+11.18,Kabupaten Pidie Jaya,Aceh,5.228899,96.244757,2026-01-05,2.9753,141.84,321.84,Barat Laut,-0.7599,0.9669
+11.18,Kabupaten Pidie Jaya,Aceh,5.228899,96.244757,2026-01-06,2.9251,157.9,337.9,Utara,-0.3915,0.9642
+11.18,Kabupaten Pidie Jaya,Aceh,5.228899,96.244757,2026-01-07,2.9916,183.85,3.85,Utara,0.0642,0.9524
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,1.68469,98.827717,2026-01-01,2.7153,337.46,157.46,Tenggara,0.7762,-1.8699
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,1.68469,98.827717,2026-01-02,2.7045,323.17,143.17,Tenggara,1.1913,-1.5908
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,1.68469,98.827717,2026-01-03,2.6854,338.65,158.65,Selatan,0.6996,-1.79
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,1.68469,98.827717,2026-01-04,2.6664,340.12,160.12,Selatan,0.613,-1.6954
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,1.68469,98.827717,2026-01-05,2.7329,335.52,155.52,Tenggara,0.7933,-1.7426
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,1.68469,98.827717,2026-01-06,2.6862,329.13,149.13,Tenggara,0.914,-1.5292
+12.01,Kabupaten Tapanuli Tengah,Sumatera Utara,1.68469,98.827717,2026-01-07,2.7243,328.77,148.77,Tenggara,1.0329,-1.7036
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,2.02185,98.961791,2026-01-01,2.8849,284.82,104.82,Timur,2.3376,-0.6184
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,2.02185,98.961791,2026-01-02,2.8522,292.93,112.93,Tenggara,1.1446,-0.4841
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,2.02185,98.961791,2026-01-03,2.8373,295.52,115.52,Tenggara,1.1341,-0.5414
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,2.02185,98.961791,2026-01-04,2.8318,305.5,125.5,Tenggara,1.0032,-0.7157
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,2.02185,98.961791,2026-01-05,2.8258,301.76,121.76,Tenggara,1.0178,-0.6301
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,2.02185,98.961791,2026-01-06,2.8567,299.73,119.73,Tenggara,1.3684,-0.7814
+12.02,Kabupaten Tapanuli Utara,Sumatera Utara,2.02185,98.961791,2026-01-07,2.8384,288.8,108.8,Timur,2.0396,-0.6944
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,1.519662,99.302843,2026-01-01,2.7983,291.23,111.23,Timur,2.3262,-0.9037
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,1.519662,99.302843,2026-01-02,2.7153,310.08,130.08,Tenggara,1.1251,-0.9469
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,1.519662,99.302843,2026-01-03,2.6569,311.06,131.06,Tenggara,1.0646,-0.9273
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,1.519662,99.302843,2026-01-04,2.6748,318.43,138.43,Tenggara,0.8265,-0.932
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,1.519662,99.302843,2026-01-05,2.6385,314.58,134.58,Tenggara,0.9213,-0.9078
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,1.519662,99.302843,2026-01-06,2.6971,299.6,119.6,Tenggara,1.5967,-0.9069
+12.03,Kabupaten Tapanuli Selatan,Sumatera Utara,1.519662,99.302843,2026-01-07,2.7247,290.84,110.84,Timur,2.3122,-0.8802
+12.04,Kabupaten Nias,Sumatera Utara,1.241755,97.649918,2026-01-01,2.7761,256.16,76.16,Timur,2.3571,0.5807
+12.04,Kabupaten Nias,Sumatera Utara,1.241755,97.649918,2026-01-02,2.7243,257.18,77.18,Timur,1.8766,0.427
+12.04,Kabupaten Nias,Sumatera Utara,1.241755,97.649918,2026-01-03,2.7802,255.87,75.87,Timur,1.4134,0.3558
+12.04,Kabupaten Nias,Sumatera Utara,1.241755,97.649918,2026-01-04,2.8526,258.08,78.08,Timur,1.4543,0.307
+12.04,Kabupaten Nias,Sumatera Utara,1.241755,97.649918,2026-01-05,2.783,254.04,74.04,Timur,1.4363,0.4108
+12.04,Kabupaten Nias,Sumatera Utara,1.241755,97.649918,2026-01-06,2.8565,251.85,71.85,Timur,1.8646,0.6114
+12.04,Kabupaten Nias,Sumatera Utara,1.241755,97.649918,2026-01-07,2.8272,252.66,72.66,Timur,2.0877,0.6518
+12.05,Kabupaten Langkat,Sumatera Utara,3.742686,98.447535,2026-01-01,3.1433,289.69,109.69,Timur,3.0328,-1.0851
+12.05,Kabupaten Langkat,Sumatera Utara,3.742686,98.447535,2026-01-02,3.0472,291.36,111.36,Timur,2.8168,-1.1017
+12.05,Kabupaten Langkat,Sumatera Utara,3.742686,98.447535,2026-01-03,3.0685,287.65,107.65,Timur,2.8798,-0.9162
+12.05,Kabupaten Langkat,Sumatera Utara,3.742686,98.447535,2026-01-04,3.0882,291.52,111.52,Timur,2.2679,-0.8943
+12.05,Kabupaten Langkat,Sumatera Utara,3.742686,98.447535,2026-01-05,3.1208,287.65,107.65,Timur,2.8933,-0.9203
+12.05,Kabupaten Langkat,Sumatera Utara,3.742686,98.447535,2026-01-06,3.0266,287.03,107.03,Timur,2.9952,-0.9174
+12.05,Kabupaten Langkat,Sumatera Utara,3.742686,98.447535,2026-01-07,3.0902,285.26,105.26,Timur,3.0864,-0.8418
+12.06,Kabupaten Karo,Sumatera Utara,3.11068,98.501335,2026-01-01,2.8209,300.71,120.71,Tenggara,1.6221,-0.9634
+12.06,Kabupaten Karo,Sumatera Utara,3.11068,98.501335,2026-01-02,2.8951,322.17,142.17,Tenggara,0.7683,-0.9892
+12.06,Kabupaten Karo,Sumatera Utara,3.11068,98.501335,2026-01-03,2.8655,325.16,145.16,Tenggara,0.6619,-0.951
+12.06,Kabupaten Karo,Sumatera Utara,3.11068,98.501335,2026-01-04,2.9086,342.19,162.19,Selatan,0.3218,-1.0016
+12.06,Kabupaten Karo,Sumatera Utara,3.11068,98.501335,2026-01-05,2.8504,347.87,167.87,Selatan,0.1908,-0.8873
+12.06,Kabupaten Karo,Sumatera Utara,3.11068,98.501335,2026-01-06,2.9903,308.76,128.76,Tenggara,1.054,-0.8463
+12.06,Kabupaten Karo,Sumatera Utara,3.11068,98.501335,2026-01-07,2.9394,291.74,111.74,Timur,1.55,-0.6181
+12.07,Kabupaten Deli Serdang,Sumatera Utara,3.550719,98.866442,2026-01-01,3.5454,294.8,114.8,Tenggara,3.6116,-1.6691
+12.07,Kabupaten Deli Serdang,Sumatera Utara,3.550719,98.866442,2026-01-02,3.4903,294.47,114.47,Tenggara,3.451,-1.5703
+12.07,Kabupaten Deli Serdang,Sumatera Utara,3.550719,98.866442,2026-01-03,3.5282,292.42,112.42,Timur,3.2818,-1.3543
+12.07,Kabupaten Deli Serdang,Sumatera Utara,3.550719,98.866442,2026-01-04,3.5185,294.13,114.13,Tenggara,2.6328,-1.1796
+12.07,Kabupaten Deli Serdang,Sumatera Utara,3.550719,98.866442,2026-01-05,3.5463,294.59,114.59,Tenggara,2.5785,-1.1798
+12.07,Kabupaten Deli Serdang,Sumatera Utara,3.550719,98.866442,2026-01-06,3.4708,289.44,109.44,Timur,3.2942,-1.1626
+12.07,Kabupaten Deli Serdang,Sumatera Utara,3.550719,98.866442,2026-01-07,3.5252,285.82,105.82,Timur,3.3891,-0.9601
+12.08,Kabupaten Simalungun,Sumatera Utara,2.965349,98.8621,2026-01-01,3.3259,314.39,134.39,Tenggara,2.3007,-2.2524
+12.08,Kabupaten Simalungun,Sumatera Utara,2.965349,98.8621,2026-01-02,3.3227,317.04,137.04,Tenggara,2.3036,-2.4737
+12.08,Kabupaten Simalungun,Sumatera Utara,2.965349,98.8621,2026-01-03,3.3451,314.55,134.55,Tenggara,2.156,-2.1222
+12.08,Kabupaten Simalungun,Sumatera Utara,2.965349,98.8621,2026-01-04,3.3323,318.38,138.38,Tenggara,1.8715,-2.1066
+12.08,Kabupaten Simalungun,Sumatera Utara,2.965349,98.8621,2026-01-05,3.3013,324.9,144.9,Tenggara,1.557,-2.2152
+12.08,Kabupaten Simalungun,Sumatera Utara,2.965349,98.8621,2026-01-06,3.3787,309.48,129.48,Tenggara,2.2903,-1.8868
+12.08,Kabupaten Simalungun,Sumatera Utara,2.965349,98.8621,2026-01-07,3.3633,304.44,124.44,Tenggara,2.3475,-1.6096
+12.09,Kabupaten Asahan,Sumatera Utara,2.988106,99.612836,2026-01-01,3.5089,311.69,131.69,Tenggara,3.032,-2.7008
+12.09,Kabupaten Asahan,Sumatera Utara,2.988106,99.612836,2026-01-02,3.5257,312.6,132.6,Tenggara,2.9816,-2.7417
+12.09,Kabupaten Asahan,Sumatera Utara,2.988106,99.612836,2026-01-03,3.5086,317.01,137.01,Tenggara,2.3674,-2.54
+12.09,Kabupaten Asahan,Sumatera Utara,2.988106,99.612836,2026-01-04,3.547,313.24,133.24,Tenggara,2.4474,-2.3014
+12.09,Kabupaten Asahan,Sumatera Utara,2.988106,99.612836,2026-01-05,3.5719,316.62,136.62,Tenggara,2.258,-2.3894
+12.09,Kabupaten Asahan,Sumatera Utara,2.988106,99.612836,2026-01-06,3.457,307.79,127.79,Tenggara,2.9782,-2.3095
+12.09,Kabupaten Asahan,Sumatera Utara,2.988106,99.612836,2026-01-07,3.6034,308.16,128.16,Tenggara,2.9394,-2.3098
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,2.07009,99.857086,2026-01-01,3.0832,332.45,152.45,Tenggara,1.1594,-2.2223
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,2.07009,99.857086,2026-01-02,3.1824,348.78,168.78,Selatan,0.4733,-2.3858
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,2.07009,99.857086,2026-01-03,3.1222,357.1,177.1,Selatan,0.1003,-1.9797
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,2.07009,99.857086,2026-01-04,3.1037,349.02,169.02,Selatan,0.392,-2.0195
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,2.07009,99.857086,2026-01-05,3.0827,348.39,168.39,Selatan,0.3972,-1.9326
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,2.07009,99.857086,2026-01-06,3.2094,344.15,164.15,Selatan,0.6021,-2.1206
+12.10,Kabupaten Labuhanbatu,Sumatera Utara,2.07009,99.857086,2026-01-07,3.1886,338.4,158.4,Selatan,0.7027,-1.775
+12.11,Kabupaten Dairi,Sumatera Utara,2.747967,98.313969,2026-01-01,2.5609,325.31,145.31,Tenggara,0.4511,-0.6516
+12.11,Kabupaten Dairi,Sumatera Utara,2.747967,98.313969,2026-01-02,2.5962,342.31,162.31,Selatan,0.2124,-0.6659
+12.11,Kabupaten Dairi,Sumatera Utara,2.747967,98.313969,2026-01-03,2.6202,342.83,162.83,Selatan,0.1215,-0.3934
+12.11,Kabupaten Dairi,Sumatera Utara,2.747967,98.313969,2026-01-04,2.56,357.0,177.0,Selatan,0.0111,-0.211
+12.11,Kabupaten Dairi,Sumatera Utara,2.747967,98.313969,2026-01-05,2.5874,289.98,109.98,Timur,0.2001,-0.0728
+12.11,Kabupaten Dairi,Sumatera Utara,2.747967,98.313969,2026-01-06,2.6107,278.78,98.78,Timur,0.5325,-0.0822
+12.11,Kabupaten Dairi,Sumatera Utara,2.747967,98.313969,2026-01-07,2.6178,272.26,92.26,Timur,0.6797,-0.0268
+12.12,Kabupaten Toba,Sumatera Utara,2.331801,99.051021,2026-01-01,2.9376,156.17,336.17,Barat Laut,-0.7082,1.6036
+12.12,Kabupaten Toba,Sumatera Utara,2.331801,99.051021,2026-01-02,2.9273,130.36,310.36,Barat Laut,-1.3595,1.1554
+12.12,Kabupaten Toba,Sumatera Utara,2.331801,99.051021,2026-01-03,2.9856,127.52,307.52,Barat Laut,-1.5971,1.2264
+12.12,Kabupaten Toba,Sumatera Utara,2.331801,99.051021,2026-01-04,2.8791,133.28,313.28,Barat Laut,-1.3235,1.2465
+12.12,Kabupaten Toba,Sumatera Utara,2.331801,99.051021,2026-01-05,2.9037,129.29,309.29,Barat Laut,-1.6889,1.382
+12.12,Kabupaten Toba,Sumatera Utara,2.331801,99.051021,2026-01-06,2.9215,139.62,319.62,Barat Laut,-1.2194,1.4338
+12.12,Kabupaten Toba,Sumatera Utara,2.331801,99.051021,2026-01-07,2.924,138.81,318.81,Barat Laut,-1.2793,1.4621
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,0.796726,99.578809,2026-01-01,1.9992,295.79,115.79,Tenggara,1.1796,-0.5701
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,0.796726,99.578809,2026-01-02,1.975,301.57,121.57,Tenggara,0.5464,-0.3358
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,0.796726,99.578809,2026-01-03,1.9894,289.59,109.59,Timur,0.6616,-0.2355
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,0.796726,99.578809,2026-01-04,1.9893,280.42,100.42,Timur,0.5874,-0.108
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,0.796726,99.578809,2026-01-05,2.0086,289.84,109.84,Timur,0.6089,-0.2197
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,0.796726,99.578809,2026-01-06,2.0577,285.74,105.74,Timur,0.866,-0.2441
+12.13,Kabupaten Mandailing Natal,Sumatera Utara,0.796726,99.578809,2026-01-07,1.9936,277.36,97.36,Timur,1.0733,-0.1386
+12.14,Kabupaten Nias Selatan,Sumatera Utara,0.583377,97.777885,2026-01-01,3.3071,310.07,130.07,Tenggara,2.3147,-1.9468
+12.14,Kabupaten Nias Selatan,Sumatera Utara,0.583377,97.777885,2026-01-02,3.2834,309.91,129.91,Tenggara,2.0633,-1.7261
+12.14,Kabupaten Nias Selatan,Sumatera Utara,0.583377,97.777885,2026-01-03,3.3699,314.12,134.12,Tenggara,1.5969,-1.5486
+12.14,Kabupaten Nias Selatan,Sumatera Utara,0.583377,97.777885,2026-01-04,3.3478,319.21,139.21,Tenggara,1.725,-1.9994
+12.14,Kabupaten Nias Selatan,Sumatera Utara,0.583377,97.777885,2026-01-05,3.4032,312.39,132.39,Tenggara,1.9101,-1.7437
+12.14,Kabupaten Nias Selatan,Sumatera Utara,0.583377,97.777885,2026-01-06,3.3787,302.91,122.91,Tenggara,2.4042,-1.5559
+12.14,Kabupaten Nias Selatan,Sumatera Utara,0.583377,97.777885,2026-01-07,3.3256,297.65,117.65,Tenggara,2.5936,-1.3586
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,2.541054,98.322589,2026-01-01,2.2343,197.99,17.99,Utara,0.2619,0.8068
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,2.541054,98.322589,2026-01-02,2.3476,172.81,352.81,Utara,-0.0834,0.6613
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,2.541054,98.322589,2026-01-03,2.2843,150.75,330.75,Barat Laut,-0.3104,0.5543
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,2.541054,98.322589,2026-01-04,2.3393,139.04,319.04,Barat Laut,-0.5392,0.6212
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,2.541054,98.322589,2026-01-05,2.3237,153.76,333.76,Barat Laut,-0.4527,0.9182
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,2.541054,98.322589,2026-01-06,2.3439,172.06,352.06,Utara,-0.1101,0.7888
+12.15,Kabupaten Pakpak Bharat,Sumatera Utara,2.541054,98.322589,2026-01-07,2.2955,193.95,13.95,Utara,0.1939,0.7808
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,2.250279,98.790454,2026-01-01,3.4116,289.53,109.53,Timur,2.1472,-0.7618
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,2.250279,98.790454,2026-01-02,3.4661,317.35,137.35,Tenggara,0.7339,-0.7968
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,2.250279,98.790454,2026-01-03,3.4943,313.81,133.81,Tenggara,0.7277,-0.6981
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,2.250279,98.790454,2026-01-04,3.454,327.95,147.95,Tenggara,0.5882,-0.9394
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,2.250279,98.790454,2026-01-05,3.4561,326.58,146.58,Tenggara,0.5086,-0.7708
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,2.250279,98.790454,2026-01-06,3.4562,307.78,127.78,Tenggara,1.0603,-0.8219
+12.16,Kabupaten Humbang Hasundutan,Sumatera Utara,2.250279,98.790454,2026-01-07,3.4735,290.21,110.21,Timur,1.7612,-0.6485
+12.17,Kabupaten Samosir,Sumatera Utara,2.559871,98.722389,2026-01-01,2.5229,342.19,162.19,Selatan,0.8215,-2.5573
+12.17,Kabupaten Samosir,Sumatera Utara,2.559871,98.722389,2026-01-02,2.5376,338.53,158.53,Selatan,0.8763,-2.228
+12.17,Kabupaten Samosir,Sumatera Utara,2.559871,98.722389,2026-01-03,2.6361,339.24,159.24,Selatan,0.8532,-2.2509
+12.17,Kabupaten Samosir,Sumatera Utara,2.559871,98.722389,2026-01-04,2.6066,347.27,167.27,Selatan,0.4767,-2.1105
+12.17,Kabupaten Samosir,Sumatera Utara,2.559871,98.722389,2026-01-05,2.5651,339.1,159.1,Selatan,0.7523,-1.9699
+12.17,Kabupaten Samosir,Sumatera Utara,2.559871,98.722389,2026-01-06,2.5425,338.89,158.89,Selatan,0.7451,-1.9303
+12.17,Kabupaten Samosir,Sumatera Utara,2.559871,98.722389,2026-01-07,2.5163,339.24,159.24,Selatan,0.7116,-1.8775
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,3.491265,99.12592,2026-01-01,3.6592,296.76,116.76,Tenggara,3.6978,-1.8646
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,3.491265,99.12592,2026-01-02,3.6406,293.89,113.89,Tenggara,3.7509,-1.6615
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,3.491265,99.12592,2026-01-03,3.6284,297.39,117.39,Tenggara,3.6385,-1.8856
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,3.491265,99.12592,2026-01-04,3.5758,295.88,115.88,Tenggara,2.9478,-1.4298
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,3.491265,99.12592,2026-01-05,3.6573,297.91,117.91,Tenggara,2.7204,-1.441
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,3.491265,99.12592,2026-01-06,3.558,287.59,107.59,Timur,3.5358,-1.1211
+12.18,Kabupaten Serdang Bedagai,Sumatera Utara,3.491265,99.12592,2026-01-07,3.6778,287.67,107.67,Timur,3.5419,-1.1284
+12.19,Kabupaten Batu Bara,Sumatera Utara,3.171775,99.420981,2026-01-01,3.5361,306.87,126.87,Tenggara,3.2597,-2.4452
+12.19,Kabupaten Batu Bara,Sumatera Utara,3.171775,99.420981,2026-01-02,3.5621,304.1,124.1,Tenggara,3.4313,-2.3227
+12.19,Kabupaten Batu Bara,Sumatera Utara,3.171775,99.420981,2026-01-03,3.5867,301.9,121.9,Tenggara,3.1892,-1.9848
+12.19,Kabupaten Batu Bara,Sumatera Utara,3.171775,99.420981,2026-01-04,3.5146,303.79,123.79,Tenggara,2.7553,-1.8441
+12.19,Kabupaten Batu Bara,Sumatera Utara,3.171775,99.420981,2026-01-05,3.5146,307.11,127.11,Tenggara,2.5391,-1.9212
+12.19,Kabupaten Batu Bara,Sumatera Utara,3.171775,99.420981,2026-01-06,3.6101,296.62,116.62,Tenggara,3.3784,-1.6935
+12.19,Kabupaten Batu Bara,Sumatera Utara,3.171775,99.420981,2026-01-07,3.6062,296.69,116.69,Tenggara,3.189,-1.6034
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,1.494549,99.619709,2026-01-01,3.0191,313.57,133.57,Tenggara,1.4332,-1.3632
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,1.494549,99.619709,2026-01-02,3.1063,14.22,194.22,Selatan,-0.3028,-1.1948
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,1.494549,99.619709,2026-01-03,3.1394,5.4,185.4,Selatan,-0.0913,-0.9664
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,1.494549,99.619709,2026-01-04,3.266,344.46,164.46,Selatan,0.2535,-0.9115
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,1.494549,99.619709,2026-01-05,3.0989,352.95,172.95,Selatan,0.1138,-0.9202
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,1.494549,99.619709,2026-01-06,3.1778,344.06,164.06,Selatan,0.2653,-0.9288
+12.20,Kabupaten Padang Lawas Utara,Sumatera Utara,1.494549,99.619709,2026-01-07,3.2014,308.31,128.31,Tenggara,0.9285,-0.7336
+12.21,Kabupaten Padang Lawas,Sumatera Utara,1.05559,99.77552,2026-01-01,2.1929,295.26,115.26,Tenggara,0.9254,-0.4366
+12.21,Kabupaten Padang Lawas,Sumatera Utara,1.05559,99.77552,2026-01-02,2.1881,296.3,116.3,Tenggara,0.3899,-0.1927
+12.21,Kabupaten Padang Lawas,Sumatera Utara,1.05559,99.77552,2026-01-03,2.23,276.41,96.41,Timur,0.4503,-0.0506
+12.21,Kabupaten Padang Lawas,Sumatera Utara,1.05559,99.77552,2026-01-04,2.2834,256.17,76.17,Timur,0.452,0.1113
+12.21,Kabupaten Padang Lawas,Sumatera Utara,1.05559,99.77552,2026-01-05,2.2268,261.44,81.44,Timur,0.0516,0.0078
+12.21,Kabupaten Padang Lawas,Sumatera Utara,1.05559,99.77552,2026-01-06,2.2709,259.45,79.45,Timur,0.4718,0.0879
+12.21,Kabupaten Padang Lawas,Sumatera Utara,1.05559,99.77552,2026-01-07,2.2264,260.13,80.13,Timur,0.59,0.1027
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,1.868221,100.041146,2026-01-01,3.4129,331.93,151.93,Tenggara,1.441,-2.7023
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,1.868221,100.041146,2026-01-02,3.4241,342.8,162.8,Selatan,0.8102,-2.6167
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,1.868221,100.041146,2026-01-03,3.5292,342.32,162.32,Selatan,0.7677,-2.4092
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,1.868221,100.041146,2026-01-04,3.4439,337.66,157.66,Selatan,1.0569,-2.5714
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,1.868221,100.041146,2026-01-05,3.4653,340.67,160.67,Selatan,0.8291,-2.3631
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,1.868221,100.041146,2026-01-06,3.5174,331.97,151.97,Tenggara,1.1844,-2.2248
+12.22,Kabupaten Labuhanbatu Selatan,Sumatera Utara,1.868221,100.041146,2026-01-07,3.5726,331.94,151.94,Tenggara,1.2074,-2.2652
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,2.562849,99.658069,2026-01-01,3.1472,306.5,126.5,Tenggara,2.2444,-1.6607
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,2.562849,99.658069,2026-01-02,3.1477,312.0,132.0,Tenggara,1.9578,-1.763
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,2.562849,99.658069,2026-01-03,3.1381,317.21,137.21,Tenggara,1.4652,-1.5829
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,2.562849,99.658069,2026-01-04,3.1714,307.95,127.95,Tenggara,1.3963,-1.0889
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,2.562849,99.658069,2026-01-05,3.1473,302.0,122.0,Tenggara,1.6194,-1.0119
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,2.562849,99.658069,2026-01-06,3.1749,289.21,109.21,Timur,2.1086,-0.7346
+12.23,Kabupaten Labuhanbatu Utara,Sumatera Utara,2.562849,99.658069,2026-01-07,3.2,288.42,108.42,Timur,2.1545,-0.7174
+12.24,Kabupaten Nias Utara,Sumatera Utara,1.389322,97.381362,2026-01-01,2.4491,243.39,63.39,Timur Laut,1.509,0.756
+12.24,Kabupaten Nias Utara,Sumatera Utara,1.389322,97.381362,2026-01-02,2.4873,223.46,43.46,Timur Laut,0.8349,0.8811
+12.24,Kabupaten Nias Utara,Sumatera Utara,1.389322,97.381362,2026-01-03,2.4251,216.55,36.55,Timur Laut,0.6292,0.8489
+12.24,Kabupaten Nias Utara,Sumatera Utara,1.389322,97.381362,2026-01-04,2.4912,206.02,26.02,Timur Laut,0.4301,0.8812
+12.24,Kabupaten Nias Utara,Sumatera Utara,1.389322,97.381362,2026-01-05,2.4513,209.4,29.4,Timur Laut,0.5382,0.9552
+12.24,Kabupaten Nias Utara,Sumatera Utara,1.389322,97.381362,2026-01-06,2.5343,231.28,51.28,Timur Laut,1.0177,0.816
+12.24,Kabupaten Nias Utara,Sumatera Utara,1.389322,97.381362,2026-01-07,2.5212,238.9,58.9,Timur Laut,1.3966,0.8423
+12.25,Kabupaten Nias Barat,Sumatera Utara,0.998963,97.495252,2026-01-01,3.0655,277.02,97.02,Timur,1.0091,-0.1243
+12.25,Kabupaten Nias Barat,Sumatera Utara,0.998963,97.495252,2026-01-02,3.0752,298.15,118.15,Tenggara,0.4686,-0.2507
+12.25,Kabupaten Nias Barat,Sumatera Utara,0.998963,97.495252,2026-01-03,3.0621,339.17,159.17,Selatan,0.1932,-0.5078
+12.25,Kabupaten Nias Barat,Sumatera Utara,0.998963,97.495252,2026-01-04,3.1015,329.08,149.08,Tenggara,0.2252,-0.3759
+12.25,Kabupaten Nias Barat,Sumatera Utara,0.998963,97.495252,2026-01-05,3.0066,274.27,94.27,Timur,0.4994,-0.0373
+12.25,Kabupaten Nias Barat,Sumatera Utara,0.998963,97.495252,2026-01-06,3.0261,249.82,69.82,Timur,0.6361,0.2338
+12.25,Kabupaten Nias Barat,Sumatera Utara,0.998963,97.495252,2026-01-07,3.0574,269.52,89.52,Timur,1.2478,0.0104
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,-1.348016,100.577717,2026-01-01,3.0476,347.71,167.71,Selatan,0.5464,-2.5086
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,-1.348016,100.577717,2026-01-02,2.9785,0.85,180.85,Selatan,-0.0322,-2.161
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,-1.348016,100.577717,2026-01-03,3.0335,2.67,182.67,Selatan,-0.0969,-2.0777
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,-1.348016,100.577717,2026-01-04,3.0777,9.62,189.62,Selatan,-0.3195,-1.8855
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,-1.348016,100.577717,2026-01-05,3.0271,9.42,189.42,Selatan,-0.3458,-2.0851
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,-1.348016,100.577717,2026-01-06,3.0727,8.97,188.97,Selatan,-0.293,-1.8557
+13.01,Kabupaten Pesisir Selatan,Sumatera Barat,-1.348016,100.577717,2026-01-07,3.0412,357.54,177.54,Selatan,0.0827,-1.9211
+13.02,Kabupaten Solok,Sumatera Barat,-0.951571,100.621364,2026-01-01,2.8125,247.27,67.27,Timur Laut,2.3149,0.97
+13.02,Kabupaten Solok,Sumatera Barat,-0.951571,100.621364,2026-01-02,2.7746,243.64,63.64,Timur Laut,1.9959,0.9891
+13.02,Kabupaten Solok,Sumatera Barat,-0.951571,100.621364,2026-01-03,2.7909,232.59,52.59,Timur Laut,1.3953,1.067
+13.02,Kabupaten Solok,Sumatera Barat,-0.951571,100.621364,2026-01-04,2.8005,235.06,55.06,Timur Laut,1.5967,1.1155
+13.02,Kabupaten Solok,Sumatera Barat,-0.951571,100.621364,2026-01-05,2.786,234.6,54.6,Timur Laut,1.6575,1.1777
+13.02,Kabupaten Solok,Sumatera Barat,-0.951571,100.621364,2026-01-06,2.7955,239.09,59.09,Timur Laut,1.9365,1.1594
+13.02,Kabupaten Solok,Sumatera Barat,-0.951571,100.621364,2026-01-07,2.8591,242.24,62.24,Timur Laut,2.316,1.2192
+13.03,Kabupaten Sijunjung,Sumatera Barat,-0.665781,100.94461,2026-01-01,2.4525,311.33,131.33,Tenggara,1.8284,-1.6079
+13.03,Kabupaten Sijunjung,Sumatera Barat,-0.665781,100.94461,2026-01-02,2.4983,308.81,128.81,Tenggara,1.7485,-1.4065
+13.03,Kabupaten Sijunjung,Sumatera Barat,-0.665781,100.94461,2026-01-03,2.5534,319.55,139.55,Tenggara,1.1754,-1.3787
+13.03,Kabupaten Sijunjung,Sumatera Barat,-0.665781,100.94461,2026-01-04,2.5103,310.4,130.4,Tenggara,1.503,-1.2791
+13.03,Kabupaten Sijunjung,Sumatera Barat,-0.665781,100.94461,2026-01-05,2.4406,312.28,132.28,Tenggara,1.4072,-1.2795
+13.03,Kabupaten Sijunjung,Sumatera Barat,-0.665781,100.94461,2026-01-06,2.5601,314.47,134.47,Tenggara,1.2704,-1.2471
+13.03,Kabupaten Sijunjung,Sumatera Barat,-0.665781,100.94461,2026-01-07,2.564,312.28,132.28,Tenggara,1.4393,-1.3087
+13.04,Kabupaten Tanah Datar,Sumatera Barat,-0.474365,100.623418,2026-01-01,2.4185,277.97,97.97,Timur,1.8693,-0.2618
+13.04,Kabupaten Tanah Datar,Sumatera Barat,-0.474365,100.623418,2026-01-02,2.4322,275.63,95.63,Timur,1.4556,-0.1435
+13.04,Kabupaten Tanah Datar,Sumatera Barat,-0.474365,100.623418,2026-01-03,2.4229,287.26,107.26,Timur,0.8905,-0.2766
+13.04,Kabupaten Tanah Datar,Sumatera Barat,-0.474365,100.623418,2026-01-04,2.457,294.19,114.19,Tenggara,0.9582,-0.4304
+13.04,Kabupaten Tanah Datar,Sumatera Barat,-0.474365,100.623418,2026-01-05,2.3628,288.63,108.63,Timur,1.1971,-0.4035
+13.04,Kabupaten Tanah Datar,Sumatera Barat,-0.474365,100.623418,2026-01-06,2.4243,284.7,104.7,Timur,1.3177,-0.3456
+13.04,Kabupaten Tanah Datar,Sumatera Barat,-0.474365,100.623418,2026-01-07,2.4247,281.14,101.14,Timur,1.6454,-0.3241
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,-0.620998,100.306542,2026-01-01,2.6112,94.08,274.08,Barat,-2.3133,0.1652
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,-0.620998,100.306542,2026-01-02,2.5517,93.79,273.79,Barat,-2.2142,0.1466
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,-0.620998,100.306542,2026-01-03,2.5856,97.13,277.13,Barat,-1.879,0.2349
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,-0.620998,100.306542,2026-01-04,2.6071,95.78,275.78,Barat,-1.9245,0.195
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,-0.620998,100.306542,2026-01-05,2.5576,94.35,274.35,Barat,-1.9154,0.1458
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,-0.620998,100.306542,2026-01-06,2.5471,89.13,269.13,Barat,-2.2882,-0.0349
+13.05,Kabupaten Padang Pariaman,Sumatera Barat,-0.620998,100.306542,2026-01-07,2.5802,90.48,270.48,Barat,-2.287,0.0193
+13.06,Kabupaten Agam,Sumatera Barat,-0.315193,100.029656,2026-01-01,2.7655,9.72,189.72,Selatan,-0.3729,-2.1759
+13.06,Kabupaten Agam,Sumatera Barat,-0.315193,100.029656,2026-01-02,2.7823,6.9,186.9,Selatan,-0.2039,-1.6846
+13.06,Kabupaten Agam,Sumatera Barat,-0.315193,100.029656,2026-01-03,2.7833,15.74,195.74,Selatan,-0.4648,-1.6495
+13.06,Kabupaten Agam,Sumatera Barat,-0.315193,100.029656,2026-01-04,2.7929,16.98,196.98,Selatan,-0.4906,-1.6066
+13.06,Kabupaten Agam,Sumatera Barat,-0.315193,100.029656,2026-01-05,2.812,17.74,197.74,Selatan,-0.5419,-1.6936
+13.06,Kabupaten Agam,Sumatera Barat,-0.315193,100.029656,2026-01-06,2.7951,14.91,194.91,Selatan,-0.411,-1.544
+13.06,Kabupaten Agam,Sumatera Barat,-0.315193,100.029656,2026-01-07,2.8206,11.68,191.68,Selatan,-0.2765,-1.3373
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,-0.152394,100.660738,2026-01-01,2.7416,305.34,125.34,Tenggara,2.3543,-1.6696
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,-0.152394,100.660738,2026-01-02,2.7431,307.27,127.27,Tenggara,1.7835,-1.3574
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,-0.152394,100.660738,2026-01-03,2.7964,310.08,130.08,Tenggara,1.4376,-1.2099
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,-0.152394,100.660738,2026-01-04,2.7558,312.46,132.46,Tenggara,1.4285,-1.3071
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,-0.152394,100.660738,2026-01-05,2.751,311.48,131.48,Tenggara,1.5352,-1.3574
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,-0.152394,100.660738,2026-01-06,2.7863,308.47,128.47,Tenggara,1.4768,-1.1736
+13.07,Kabupaten Lima Puluh Kota,Sumatera Barat,-0.152394,100.660738,2026-01-07,2.7731,297.63,117.63,Tenggara,1.8598,-0.9734
+13.08,Kabupaten Pasaman,Sumatera Barat,0.140391,100.166987,2026-01-01,2.0304,105.23,285.23,Barat,-1.5364,0.4184
+13.08,Kabupaten Pasaman,Sumatera Barat,0.140391,100.166987,2026-01-02,2.0372,134.1,314.1,Barat Laut,-0.736,0.7133
+13.08,Kabupaten Pasaman,Sumatera Barat,0.140391,100.166987,2026-01-03,2.0774,132.25,312.25,Barat Laut,-0.7668,0.6964
+13.08,Kabupaten Pasaman,Sumatera Barat,0.140391,100.166987,2026-01-04,2.0442,112.29,292.29,Barat,-1.2924,0.5298
+13.08,Kabupaten Pasaman,Sumatera Barat,0.140391,100.166987,2026-01-05,2.0028,110.88,290.88,Barat,-1.4297,0.5455
+13.08,Kabupaten Pasaman,Sumatera Barat,0.140391,100.166987,2026-01-06,2.0557,116.09,296.09,Barat Laut,-1.3471,0.6598
+13.08,Kabupaten Pasaman,Sumatera Barat,0.140391,100.166987,2026-01-07,2.0338,109.53,289.53,Barat,-1.6245,0.5762
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,-2.054156,99.58047,2026-01-01,4.1952,298.46,118.46,Tenggara,4.0109,-2.1745
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,-2.054156,99.58047,2026-01-02,4.1901,293.3,113.3,Tenggara,3.8268,-1.648
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,-2.054156,99.58047,2026-01-03,4.188,293.4,113.4,Tenggara,3.5681,-1.5439
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,-2.054156,99.58047,2026-01-04,4.2526,295.56,115.56,Tenggara,2.994,-1.4321
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,-2.054156,99.58047,2026-01-05,4.1951,294.0,114.0,Tenggara,3.5118,-1.5638
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,-2.054156,99.58047,2026-01-06,4.2397,292.29,112.29,Timur,3.5536,-1.4569
+13.09,Kabupaten Kepulauan Mentawai,Sumatera Barat,-2.054156,99.58047,2026-01-07,4.1761,294.0,114.0,Tenggara,3.4199,-1.5224
+13.10,Kabupaten Dharmasraya,Sumatera Barat,-0.952986,101.494113,2026-01-01,3.0291,342.96,162.96,Selatan,0.8121,-2.6498
+13.10,Kabupaten Dharmasraya,Sumatera Barat,-0.952986,101.494113,2026-01-02,3.0463,337.36,157.36,Tenggara,1.0182,-2.4409
+13.10,Kabupaten Dharmasraya,Sumatera Barat,-0.952986,101.494113,2026-01-03,3.0835,344.91,164.91,Selatan,0.6658,-2.4687
+13.10,Kabupaten Dharmasraya,Sumatera Barat,-0.952986,101.494113,2026-01-04,3.0795,341.55,161.55,Selatan,0.809,-2.4245
+13.10,Kabupaten Dharmasraya,Sumatera Barat,-0.952986,101.494113,2026-01-05,3.0641,342.11,162.11,Selatan,0.8103,-2.511
+13.10,Kabupaten Dharmasraya,Sumatera Barat,-0.952986,101.494113,2026-01-06,3.1118,341.03,161.03,Selatan,0.7727,-2.2479
+13.10,Kabupaten Dharmasraya,Sumatera Barat,-0.952986,101.494113,2026-01-07,3.1227,350.11,170.11,Selatan,0.3664,-2.1005
+13.11,Kabupaten Solok Selatan,Sumatera Barat,-1.556221,101.239503,2026-01-01,1.8816,291.69,111.69,Timur,0.2675,-0.1064
+13.11,Kabupaten Solok Selatan,Sumatera Barat,-1.556221,101.239503,2026-01-02,1.854,193.99,13.99,Utara,0.0403,0.1618
+13.11,Kabupaten Solok Selatan,Sumatera Barat,-1.556221,101.239503,2026-01-03,1.9471,180.99,0.99,Utara,0.0041,0.2393
+13.11,Kabupaten Solok Selatan,Sumatera Barat,-1.556221,101.239503,2026-01-04,1.9215,144.67,324.67,Barat Laut,-0.2237,0.3156
+13.11,Kabupaten Solok Selatan,Sumatera Barat,-1.556221,101.239503,2026-01-05,1.8849,109.32,289.32,Barat,-0.5914,0.2073
+13.11,Kabupaten Solok Selatan,Sumatera Barat,-1.556221,101.239503,2026-01-06,1.92,123.26,303.26,Barat Laut,-0.5361,0.3516
+13.11,Kabupaten Solok Selatan,Sumatera Barat,-1.556221,101.239503,2026-01-07,1.8735,143.63,323.63,Barat Laut,-0.2409,0.3271
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,0.110378,99.827787,2026-01-01,2.3088,70.4,250.4,Barat,-1.79,-0.6374
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,0.110378,99.827787,2026-01-02,2.3594,80.83,260.83,Barat,-1.6887,-0.2727
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,0.110378,99.827787,2026-01-03,2.3992,82.02,262.02,Barat,-1.6048,-0.2249
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,0.110378,99.827787,2026-01-04,2.4226,86.5,266.5,Barat,-1.5164,-0.0929
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,0.110378,99.827787,2026-01-05,2.3691,88.93,268.93,Barat,-1.5688,-0.0292
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,0.110378,99.827787,2026-01-06,2.3963,84.88,264.88,Barat,-1.7408,-0.1559
+13.12,Kabupaten Pasaman Barat,Sumatera Barat,0.110378,99.827787,2026-01-07,2.362,86.11,266.11,Barat,-1.618,-0.1099
+14.01,Kabupaten Kampar,Riau,0.313892,101.017989,2026-01-01,3.6172,307.7,127.7,Tenggara,2.9269,-2.2618
+14.01,Kabupaten Kampar,Riau,0.313892,101.017989,2026-01-02,3.5706,306.84,126.84,Tenggara,2.8803,-2.158
+14.01,Kabupaten Kampar,Riau,0.313892,101.017989,2026-01-03,3.5906,310.08,130.08,Tenggara,2.4694,-2.0783
+14.01,Kabupaten Kampar,Riau,0.313892,101.017989,2026-01-04,3.5362,309.89,129.89,Tenggara,2.6268,-2.1954
+14.01,Kabupaten Kampar,Riau,0.313892,101.017989,2026-01-05,3.5634,309.04,129.04,Tenggara,2.6727,-2.1678
+14.01,Kabupaten Kampar,Riau,0.313892,101.017989,2026-01-06,3.5809,305.04,125.04,Tenggara,2.7909,-1.9573
+14.01,Kabupaten Kampar,Riau,0.313892,101.017989,2026-01-07,3.5492,303.76,123.76,Tenggara,2.621,-1.7518
+14.02,Kabupaten Indragiri Hulu,Riau,-0.393003,102.437572,2026-01-01,3.5913,325.87,145.87,Tenggara,2.0966,-3.0928
+14.02,Kabupaten Indragiri Hulu,Riau,-0.393003,102.437572,2026-01-02,3.5405,328.51,148.51,Tenggara,1.8763,-3.063
+14.02,Kabupaten Indragiri Hulu,Riau,-0.393003,102.437572,2026-01-03,3.6942,330.64,150.64,Tenggara,1.6958,-3.014
+14.02,Kabupaten Indragiri Hulu,Riau,-0.393003,102.437572,2026-01-04,3.7178,326.56,146.56,Tenggara,1.9569,-2.9631
+14.02,Kabupaten Indragiri Hulu,Riau,-0.393003,102.437572,2026-01-05,3.6016,332.68,152.68,Tenggara,1.4897,-2.8842
+14.02,Kabupaten Indragiri Hulu,Riau,-0.393003,102.437572,2026-01-06,3.6378,331.93,151.93,Tenggara,1.6099,-3.0189
+14.02,Kabupaten Indragiri Hulu,Riau,-0.393003,102.437572,2026-01-07,3.6801,331.49,151.49,Tenggara,1.5782,-2.9053
+14.03,Kabupaten Bengkalis,Riau,1.473192,102.113335,2026-01-01,3.7145,348.58,168.58,Selatan,0.7587,-3.7562
+14.03,Kabupaten Bengkalis,Riau,1.473192,102.113335,2026-01-02,3.8038,355.94,175.94,Selatan,0.2547,-3.5896
+14.03,Kabupaten Bengkalis,Riau,1.473192,102.113335,2026-01-03,3.892,2.1,182.1,Selatan,-0.1374,-3.7551
+14.03,Kabupaten Bengkalis,Riau,1.473192,102.113335,2026-01-04,3.8329,359.69,179.69,Selatan,0.0215,-3.9731
+14.03,Kabupaten Bengkalis,Riau,1.473192,102.113335,2026-01-05,3.9161,1.34,181.34,Selatan,-0.0944,-4.0387
+14.03,Kabupaten Bengkalis,Riau,1.473192,102.113335,2026-01-06,3.9314,356.42,176.42,Selatan,0.2444,-3.9045
+14.03,Kabupaten Bengkalis,Riau,1.473192,102.113335,2026-01-07,3.9734,352.98,172.98,Selatan,0.4747,-3.8571
+14.04,Kabupaten Indragiri Hilir,Riau,-0.315191,103.15785,2026-01-01,3.9511,342.03,162.03,Selatan,1.2706,-3.9173
+14.04,Kabupaten Indragiri Hilir,Riau,-0.315191,103.15785,2026-01-02,3.9458,342.67,162.67,Selatan,1.2178,-3.9037
+14.04,Kabupaten Indragiri Hilir,Riau,-0.315191,103.15785,2026-01-03,3.8767,343.05,163.05,Selatan,1.1995,-3.9351
+14.04,Kabupaten Indragiri Hilir,Riau,-0.315191,103.15785,2026-01-04,4.0696,343.55,163.55,Selatan,1.1525,-3.9022
+14.04,Kabupaten Indragiri Hilir,Riau,-0.315191,103.15785,2026-01-05,3.9763,347.66,167.66,Selatan,0.853,-3.8985
+14.04,Kabupaten Indragiri Hilir,Riau,-0.315191,103.15785,2026-01-06,4.0218,346.42,166.42,Selatan,0.952,-3.9396
+14.04,Kabupaten Indragiri Hilir,Riau,-0.315191,103.15785,2026-01-07,4.1245,348.24,168.24,Selatan,0.7953,-3.8207
+14.05,Kabupaten Pelalawan,Riau,0.383787,101.841958,2026-01-01,3.5674,331.9,151.9,Tenggara,1.8074,-3.3845
+14.05,Kabupaten Pelalawan,Riau,0.383787,101.841958,2026-01-02,3.4538,334.86,154.86,Tenggara,1.5759,-3.3586
+14.05,Kabupaten Pelalawan,Riau,0.383787,101.841958,2026-01-03,3.5771,340.09,160.09,Selatan,1.1572,-3.1954
+14.05,Kabupaten Pelalawan,Riau,0.383787,101.841958,2026-01-04,3.546,335.59,155.59,Tenggara,1.4723,-3.2435
+14.05,Kabupaten Pelalawan,Riau,0.383787,101.841958,2026-01-05,3.54,338.9,158.9,Selatan,1.2325,-3.1939
+14.05,Kabupaten Pelalawan,Riau,0.383787,101.841958,2026-01-06,3.516,337.92,157.92,Selatan,1.2868,-3.1721
+14.05,Kabupaten Pelalawan,Riau,0.383787,101.841958,2026-01-07,3.5005,337.38,157.38,Tenggara,1.2856,-3.0858
+14.06,Kabupaten Rokan Hulu,Riau,0.899709,100.30741,2026-01-01,3.0038,293.5,113.5,Tenggara,2.2545,-0.9802
+14.06,Kabupaten Rokan Hulu,Riau,0.899709,100.30741,2026-01-02,3.026,291.73,111.73,Timur,2.2542,-0.8985
+14.06,Kabupaten Rokan Hulu,Riau,0.899709,100.30741,2026-01-03,3.0959,288.86,108.86,Timur,1.7834,-0.6091
+14.06,Kabupaten Rokan Hulu,Riau,0.899709,100.30741,2026-01-04,3.1357,281.02,101.02,Timur,1.9651,-0.3826
+14.06,Kabupaten Rokan Hulu,Riau,0.899709,100.30741,2026-01-05,3.0912,285.57,105.57,Timur,1.557,-0.4338
+14.06,Kabupaten Rokan Hulu,Riau,0.899709,100.30741,2026-01-06,3.1398,281.58,101.58,Timur,2.3072,-0.4729
+14.06,Kabupaten Rokan Hulu,Riau,0.899709,100.30741,2026-01-07,3.0389,281.64,101.64,Timur,1.9639,-0.4046
+14.07,Kabupaten Rokan Hilir,Riau,2.099494,100.817651,2026-01-01,3.4358,327.89,147.89,Tenggara,1.6333,-2.6023
+14.07,Kabupaten Rokan Hilir,Riau,2.099494,100.817651,2026-01-02,3.3242,336.48,156.48,Tenggara,1.1763,-2.7027
+14.07,Kabupaten Rokan Hilir,Riau,2.099494,100.817651,2026-01-03,3.3216,343.63,163.63,Selatan,0.6799,-2.3147
+14.07,Kabupaten Rokan Hilir,Riau,2.099494,100.817651,2026-01-04,3.4088,336.93,156.93,Tenggara,0.8538,-2.0043
+14.07,Kabupaten Rokan Hilir,Riau,2.099494,100.817651,2026-01-05,3.4025,334.23,154.23,Tenggara,0.9381,-1.9433
+14.07,Kabupaten Rokan Hilir,Riau,2.099494,100.817651,2026-01-06,3.3671,318.81,138.81,Tenggara,1.4924,-1.7057
+14.07,Kabupaten Rokan Hilir,Riau,2.099494,100.817651,2026-01-07,3.4047,323.9,143.9,Tenggara,1.2321,-1.6893
+14.08,Kabupaten Siak,Riau,0.804539,102.020319,2026-01-01,3.635,338.65,158.65,Selatan,1.4548,-3.7222
+14.08,Kabupaten Siak,Riau,0.804539,102.020319,2026-01-02,3.6054,344.68,164.68,Selatan,0.9806,-3.5796
+14.08,Kabupaten Siak,Riau,0.804539,102.020319,2026-01-03,3.6582,348.85,168.85,Selatan,0.7239,-3.673
+14.08,Kabupaten Siak,Riau,0.804539,102.020319,2026-01-04,3.595,345.93,165.93,Selatan,0.9193,-3.6691
+14.08,Kabupaten Siak,Riau,0.804539,102.020319,2026-01-05,3.588,347.98,167.98,Selatan,0.7565,-3.5531
+14.08,Kabupaten Siak,Riau,0.804539,102.020319,2026-01-06,3.5965,348.09,168.09,Selatan,0.7797,-3.6957
+14.08,Kabupaten Siak,Riau,0.804539,102.020319,2026-01-07,3.6754,345.17,165.17,Selatan,0.9592,-3.6233
+14.09,Kabupaten Kuantan Singingi,Riau,-0.505301,101.538077,2026-01-01,3.5977,332.42,152.42,Tenggara,1.7877,-3.4226
+14.09,Kabupaten Kuantan Singingi,Riau,-0.505301,101.538077,2026-01-02,3.5302,331.19,151.19,Tenggara,1.7906,-3.2561
+14.09,Kabupaten Kuantan Singingi,Riau,-0.505301,101.538077,2026-01-03,3.5793,332.76,152.76,Tenggara,1.6699,-3.2437
+14.09,Kabupaten Kuantan Singingi,Riau,-0.505301,101.538077,2026-01-04,3.6381,331.73,151.73,Tenggara,1.7904,-3.3292
+14.09,Kabupaten Kuantan Singingi,Riau,-0.505301,101.538077,2026-01-05,3.5947,333.55,153.55,Tenggara,1.6485,-3.3139
+14.09,Kabupaten Kuantan Singingi,Riau,-0.505301,101.538077,2026-01-06,3.5604,332.77,152.77,Tenggara,1.7025,-3.3081
+14.09,Kabupaten Kuantan Singingi,Riau,-0.505301,101.538077,2026-01-07,3.6863,333.53,153.53,Tenggara,1.6325,-3.2788
+14.10,Kabupaten Kepulauan Meranti,Riau,1.000703,102.725682,2026-01-01,3.4819,353.07,173.07,Selatan,0.4291,-3.5297
+14.10,Kabupaten Kepulauan Meranti,Riau,1.000703,102.725682,2026-01-02,3.5498,358.1,178.1,Selatan,0.1138,-3.4309
+14.10,Kabupaten Kepulauan Meranti,Riau,1.000703,102.725682,2026-01-03,3.6676,0.8,180.8,Selatan,-0.0511,-3.6521
+14.10,Kabupaten Kepulauan Meranti,Riau,1.000703,102.725682,2026-01-04,3.6426,1.26,181.26,Selatan,-0.0838,-3.8007
+14.10,Kabupaten Kepulauan Meranti,Riau,1.000703,102.725682,2026-01-05,3.6973,1.26,181.26,Selatan,-0.0842,-3.8138
+14.10,Kabupaten Kepulauan Meranti,Riau,1.000703,102.725682,2026-01-06,3.6035,2.04,182.04,Selatan,-0.1338,-3.7576
+14.10,Kabupaten Kepulauan Meranti,Riau,1.000703,102.725682,2026-01-07,3.6747,359.3,179.3,Selatan,0.0449,-3.6906
+15.01,Kabupaten Kerinci,Jambi,-2.057363,101.388466,2026-01-01,2.6011,283.73,103.73,Timur,2.7851,-0.6803
+15.01,Kabupaten Kerinci,Jambi,-2.057363,101.388466,2026-01-02,2.5863,281.2,101.2,Timur,2.7048,-0.5354
+15.01,Kabupaten Kerinci,Jambi,-2.057363,101.388466,2026-01-03,2.626,279.4,99.4,Timur,2.6119,-0.4323
+15.01,Kabupaten Kerinci,Jambi,-2.057363,101.388466,2026-01-04,2.6534,281.23,101.23,Timur,2.5158,-0.4993
+15.01,Kabupaten Kerinci,Jambi,-2.057363,101.388466,2026-01-05,2.5535,281.91,101.91,Timur,2.5192,-0.5313
+15.01,Kabupaten Kerinci,Jambi,-2.057363,101.388466,2026-01-06,2.5821,282.7,102.7,Timur,2.3877,-0.5382
+15.01,Kabupaten Kerinci,Jambi,-2.057363,101.388466,2026-01-07,2.6468,280.78,100.78,Timur,2.7242,-0.5185
+15.02,Kabupaten Merangin,Jambi,-2.060061,102.274329,2026-01-01,3.4102,314.67,134.67,Tenggara,2.4231,-2.3953
+15.02,Kabupaten Merangin,Jambi,-2.060061,102.274329,2026-01-02,3.4534,313.25,133.25,Tenggara,2.4695,-2.3228
+15.02,Kabupaten Merangin,Jambi,-2.060061,102.274329,2026-01-03,3.4793,315.02,135.02,Tenggara,2.4131,-2.4146
+15.02,Kabupaten Merangin,Jambi,-2.060061,102.274329,2026-01-04,3.3561,319.15,139.15,Tenggara,2.208,-2.5539
+15.02,Kabupaten Merangin,Jambi,-2.060061,102.274329,2026-01-05,3.3963,315.39,135.39,Tenggara,2.2803,-2.3114
+15.02,Kabupaten Merangin,Jambi,-2.060061,102.274329,2026-01-06,3.4957,316.71,136.71,Tenggara,2.2755,-2.416
+15.02,Kabupaten Merangin,Jambi,-2.060061,102.274329,2026-01-07,3.5734,314.99,134.99,Tenggara,2.4803,-2.4793
+15.03,Kabupaten Sarolangun,Jambi,-2.313216,102.750412,2026-01-01,3.595,323.42,143.42,Tenggara,2.2997,-3.0993
+15.03,Kabupaten Sarolangun,Jambi,-2.313216,102.750412,2026-01-02,3.5339,323.1,143.1,Tenggara,2.3227,-3.0941
+15.03,Kabupaten Sarolangun,Jambi,-2.313216,102.750412,2026-01-03,3.5771,325.2,145.2,Tenggara,2.1923,-3.1543
+15.03,Kabupaten Sarolangun,Jambi,-2.313216,102.750412,2026-01-04,3.5699,326.9,146.9,Tenggara,2.0912,-3.2082
+15.03,Kabupaten Sarolangun,Jambi,-2.313216,102.750412,2026-01-05,3.6156,324.44,144.44,Tenggara,2.2299,-3.1197
+15.03,Kabupaten Sarolangun,Jambi,-2.313216,102.750412,2026-01-06,3.6636,324.15,144.15,Tenggara,2.254,-3.1195
+15.03,Kabupaten Sarolangun,Jambi,-2.313216,102.750412,2026-01-07,3.6797,325.35,145.35,Tenggara,2.1495,-3.1105
+15.04,Kabupaten Batanghari,Jambi,-1.693609,103.272996,2026-01-01,3.7891,321.43,141.43,Tenggara,2.6515,-3.3252
+15.04,Kabupaten Batanghari,Jambi,-1.693609,103.272996,2026-01-02,3.7057,324.09,144.09,Tenggara,2.3755,-3.2808
+15.04,Kabupaten Batanghari,Jambi,-1.693609,103.272996,2026-01-03,3.7209,325.0,145.0,Tenggara,2.4414,-3.4864
+15.04,Kabupaten Batanghari,Jambi,-1.693609,103.272996,2026-01-04,3.8719,323.91,143.91,Tenggara,2.4701,-3.3888
+15.04,Kabupaten Batanghari,Jambi,-1.693609,103.272996,2026-01-05,3.7967,326.11,146.11,Tenggara,2.3667,-3.5231
+15.04,Kabupaten Batanghari,Jambi,-1.693609,103.272996,2026-01-06,3.7898,327.19,147.19,Tenggara,2.2176,-3.44
+15.04,Kabupaten Batanghari,Jambi,-1.693609,103.272996,2026-01-07,3.8359,324.72,144.72,Tenggara,2.3324,-3.296
+15.05,Kabupaten Muaro Jambi,Jambi,-1.448251,103.515496,2026-01-01,3.6709,329.32,149.32,Tenggara,2.1139,-3.5636
+15.05,Kabupaten Muaro Jambi,Jambi,-1.448251,103.515496,2026-01-02,3.6844,330.62,150.62,Tenggara,1.9703,-3.499
+15.05,Kabupaten Muaro Jambi,Jambi,-1.448251,103.515496,2026-01-03,3.7008,331.31,151.31,Tenggara,1.9601,-3.5813
+15.05,Kabupaten Muaro Jambi,Jambi,-1.448251,103.515496,2026-01-04,3.7392,329.05,149.05,Tenggara,2.1289,-3.5506
+15.05,Kabupaten Muaro Jambi,Jambi,-1.448251,103.515496,2026-01-05,3.7733,330.65,150.65,Tenggara,2.0287,-3.6077
+15.05,Kabupaten Muaro Jambi,Jambi,-1.448251,103.515496,2026-01-06,3.7982,329.23,149.23,Tenggara,2.0519,-3.4464
+15.05,Kabupaten Muaro Jambi,Jambi,-1.448251,103.515496,2026-01-07,3.8373,330.0,150.0,Tenggara,1.9926,-3.4515
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,-0.826701,103.461214,2026-01-01,3.5444,325.8,145.8,Tenggara,2.0031,-2.9476
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,-0.826701,103.461214,2026-01-02,3.5401,329.04,149.04,Tenggara,1.8019,-3.0035
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,-0.826701,103.461214,2026-01-03,3.5264,331.37,151.37,Tenggara,1.6695,-3.0581
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,-0.826701,103.461214,2026-01-04,3.5875,329.98,149.98,Tenggara,1.8025,-3.1198
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,-0.826701,103.461214,2026-01-05,3.561,332.53,152.53,Tenggara,1.6125,-3.1013
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,-0.826701,103.461214,2026-01-06,3.6511,331.81,151.81,Tenggara,1.5918,-2.97
+15.06,Kabupaten Tanjung Jabung Barat,Jambi,-0.826701,103.461214,2026-01-07,3.6419,332.91,152.91,Tenggara,1.4233,-2.7828
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,-1.206229,103.790428,2026-01-01,4.2107,333.89,153.89,Tenggara,2.1152,-4.3152
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,-1.206229,103.790428,2026-01-02,4.0359,333.1,153.1,Tenggara,2.0034,-3.9489
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,-1.206229,103.790428,2026-01-03,4.1365,336.34,156.34,Tenggara,1.7975,-4.1022
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,-1.206229,103.790428,2026-01-04,4.1805,333.7,153.7,Tenggara,1.9939,-4.0341
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,-1.206229,103.790428,2026-01-05,4.1406,332.64,152.64,Tenggara,2.0638,-3.9889
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,-1.206229,103.790428,2026-01-06,4.188,332.53,152.53,Tenggara,2.0367,-3.9171
+15.07,Kabupaten Tanjung Jabung Timur,Jambi,-1.206229,103.790428,2026-01-07,4.1228,332.86,152.86,Tenggara,1.9369,-3.7785
+15.08,Kabupaten Bungo,Jambi,-1.516316,102.118689,2026-01-01,3.5651,319.02,139.02,Tenggara,2.5426,-2.9271
+15.08,Kabupaten Bungo,Jambi,-1.516316,102.118689,2026-01-02,3.5563,317.7,137.7,Tenggara,2.6943,-2.9609
+15.08,Kabupaten Bungo,Jambi,-1.516316,102.118689,2026-01-03,3.5455,320.39,140.39,Tenggara,2.4634,-2.9764
+15.08,Kabupaten Bungo,Jambi,-1.516316,102.118689,2026-01-04,3.6781,320.89,140.89,Tenggara,2.4518,-3.0156
+15.08,Kabupaten Bungo,Jambi,-1.516316,102.118689,2026-01-05,3.6118,317.46,137.46,Tenggara,2.7796,-3.0289
+15.08,Kabupaten Bungo,Jambi,-1.516316,102.118689,2026-01-06,3.6272,320.29,140.29,Tenggara,2.5295,-3.0452
+15.08,Kabupaten Bungo,Jambi,-1.516316,102.118689,2026-01-07,3.6776,319.83,139.83,Tenggara,2.5487,-3.0198
+15.09,Kabupaten Tebo,Jambi,-1.466216,102.358276,2026-01-01,3.7038,322.07,142.07,Tenggara,2.4531,-3.1477
+15.09,Kabupaten Tebo,Jambi,-1.466216,102.358276,2026-01-02,3.5694,320.5,140.5,Tenggara,2.5428,-3.0846
+15.09,Kabupaten Tebo,Jambi,-1.466216,102.358276,2026-01-03,3.6957,320.92,140.92,Tenggara,2.5372,-3.1247
+15.09,Kabupaten Tebo,Jambi,-1.466216,102.358276,2026-01-04,3.7742,321.74,141.74,Tenggara,2.5497,-3.2334
+15.09,Kabupaten Tebo,Jambi,-1.466216,102.358276,2026-01-05,3.7538,319.44,139.44,Tenggara,2.656,-3.1028
+15.09,Kabupaten Tebo,Jambi,-1.466216,102.358276,2026-01-06,3.925,318.38,138.38,Tenggara,2.7429,-3.0876
+15.09,Kabupaten Tebo,Jambi,-1.466216,102.358276,2026-01-07,3.842,320.17,140.17,Tenggara,2.4979,-2.9946
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,-4.16571,104.197771,2026-01-01,4.2055,328.53,148.53,Tenggara,2.4187,-3.9521
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,-4.16571,104.197771,2026-01-02,4.0236,329.63,149.63,Tenggara,2.0109,-3.4316
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,-4.16571,104.197771,2026-01-03,4.0316,328.37,148.37,Tenggara,2.1007,-3.4102
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,-4.16571,104.197771,2026-01-04,4.0063,330.41,150.41,Tenggara,1.9099,-3.3639
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,-4.16571,104.197771,2026-01-05,4.0324,328.28,148.28,Tenggara,2.0719,-3.3516
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,-4.16571,104.197771,2026-01-06,3.9848,329.4,149.4,Tenggara,1.9894,-3.3635
+16.01,Kabupaten Ogan Komering Ulu,Sumatera Selatan,-4.16571,104.197771,2026-01-07,4.0274,328.74,148.74,Tenggara,2.094,-3.4489
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,-3.411646,104.82302,2026-01-01,4.0726,308.9,128.9,Tenggara,3.3382,-2.6933
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,-3.411646,104.82302,2026-01-02,4.0118,305.09,125.09,Tenggara,3.3054,-2.3222
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,-3.411646,104.82302,2026-01-03,4.0349,306.57,126.57,Tenggara,3.3413,-2.4783
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,-3.411646,104.82302,2026-01-04,4.102,310.36,130.36,Tenggara,3.0325,-2.5776
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,-3.411646,104.82302,2026-01-05,4.1545,308.22,128.22,Tenggara,3.2991,-2.5985
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,-3.411646,104.82302,2026-01-06,4.1203,309.86,129.86,Tenggara,3.3644,-2.8089
+16.02,Kabupaten Ogan Komering Ilir,Sumatera Selatan,-3.411646,104.82302,2026-01-07,4.1153,307.14,127.14,Tenggara,3.4777,-2.6338
+16.03,Kabupaten Muara Enim,Sumatera Selatan,-3.65563,103.777004,2026-01-01,4.1238,306.56,126.56,Tenggara,3.6067,-2.675
+16.03,Kabupaten Muara Enim,Sumatera Selatan,-3.65563,103.777004,2026-01-02,4.0671,309.3,129.3,Tenggara,3.2358,-2.6487
+16.03,Kabupaten Muara Enim,Sumatera Selatan,-3.65563,103.777004,2026-01-03,4.0049,307.53,127.53,Tenggara,3.5097,-2.6965
+16.03,Kabupaten Muara Enim,Sumatera Selatan,-3.65563,103.777004,2026-01-04,4.1763,310.81,130.81,Tenggara,3.3641,-2.9044
+16.03,Kabupaten Muara Enim,Sumatera Selatan,-3.65563,103.777004,2026-01-05,4.1021,310.18,130.18,Tenggara,3.2592,-2.7525
+16.03,Kabupaten Muara Enim,Sumatera Selatan,-3.65563,103.777004,2026-01-06,4.0906,309.5,129.5,Tenggara,3.2711,-2.6968
+16.03,Kabupaten Muara Enim,Sumatera Selatan,-3.65563,103.777004,2026-01-07,4.1505,310.55,130.55,Tenggara,3.3521,-2.8679
+16.04,Kabupaten Lahat,Sumatera Selatan,-3.778186,103.550481,2026-01-01,3.5174,293.08,113.08,Tenggara,3.5327,-1.5051
+16.04,Kabupaten Lahat,Sumatera Selatan,-3.778186,103.550481,2026-01-02,3.5819,295.33,115.33,Tenggara,3.2792,-1.5519
+16.04,Kabupaten Lahat,Sumatera Selatan,-3.778186,103.550481,2026-01-03,3.5496,294.05,114.05,Tenggara,3.4899,-1.5578
+16.04,Kabupaten Lahat,Sumatera Selatan,-3.778186,103.550481,2026-01-04,3.6009,294.32,114.32,Tenggara,3.5386,-1.5992
+16.04,Kabupaten Lahat,Sumatera Selatan,-3.778186,103.550481,2026-01-05,3.6798,291.26,111.26,Timur,3.4013,-1.3237
+16.04,Kabupaten Lahat,Sumatera Selatan,-3.778186,103.550481,2026-01-06,3.5479,287.71,107.71,Timur,3.5457,-1.1323
+16.04,Kabupaten Lahat,Sumatera Selatan,-3.778186,103.550481,2026-01-07,3.6682,287.36,107.36,Timur,3.3635,-1.0515
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,-3.243508,103.011586,2026-01-01,3.2463,332.16,152.16,Tenggara,1.689,-3.198
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,-3.243508,103.011586,2026-01-02,3.3182,328.25,148.25,Tenggara,1.8427,-2.9775
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,-3.243508,103.011586,2026-01-03,3.2943,328.73,148.73,Tenggara,1.8584,-3.0607
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,-3.243508,103.011586,2026-01-04,3.2391,332.06,152.06,Tenggara,1.7309,-3.2644
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,-3.243508,103.011586,2026-01-05,3.2965,329.85,149.85,Tenggara,1.8202,-3.1331
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,-3.243508,103.011586,2026-01-06,3.2806,329.96,149.96,Tenggara,1.7773,-3.0736
+16.05,Kabupaten Musi Rawas,Sumatera Selatan,-3.243508,103.011586,2026-01-07,3.3057,331.91,151.91,Tenggara,1.7125,-3.208
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,-2.888843,103.840229,2026-01-01,3.7605,309.89,129.89,Tenggara,3.1924,-2.6681
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,-2.888843,103.840229,2026-01-02,3.6772,309.9,129.9,Tenggara,3.0036,-2.5116
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,-2.888843,103.840229,2026-01-03,3.7697,308.35,128.35,Tenggara,3.2075,-2.5381
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,-2.888843,103.840229,2026-01-04,3.8235,310.59,130.59,Tenggara,3.0896,-2.6473
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,-2.888843,103.840229,2026-01-05,3.9211,311.58,131.58,Tenggara,3.0172,-2.6766
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,-2.888843,103.840229,2026-01-06,3.886,310.15,130.15,Tenggara,3.1343,-2.6436
+16.06,Kabupaten Musi Banyuasin,Sumatera Selatan,-2.888843,103.840229,2026-01-07,3.87,309.81,129.81,Tenggara,3.1325,-2.611
+16.07,Kabupaten Banyuasin,Sumatera Selatan,-2.916811,104.406642,2026-01-01,3.6358,312.18,132.18,Tenggara,2.851,-2.5838
+16.07,Kabupaten Banyuasin,Sumatera Selatan,-2.916811,104.406642,2026-01-02,3.6986,312.83,132.83,Tenggara,2.7209,-2.5223
+16.07,Kabupaten Banyuasin,Sumatera Selatan,-2.916811,104.406642,2026-01-03,3.7762,313.16,133.16,Tenggara,2.688,-2.5206
+16.07,Kabupaten Banyuasin,Sumatera Selatan,-2.916811,104.406642,2026-01-04,3.7444,316.12,136.12,Tenggara,2.6911,-2.7989
+16.07,Kabupaten Banyuasin,Sumatera Selatan,-2.916811,104.406642,2026-01-05,3.7371,317.17,137.17,Tenggara,2.6033,-2.808
+16.07,Kabupaten Banyuasin,Sumatera Selatan,-2.916811,104.406642,2026-01-06,3.7806,316.89,136.89,Tenggara,2.4955,-2.6654
+16.07,Kabupaten Banyuasin,Sumatera Selatan,-2.916811,104.406642,2026-01-07,3.7226,313.11,133.11,Tenggara,2.7582,-2.5817
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,-4.368781,104.358447,2026-01-01,4.6159,316.66,136.66,Tenggara,3.4153,-3.6191
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,-4.368781,104.358447,2026-01-02,4.4169,316.13,136.13,Tenggara,3.0259,-3.1481
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,-4.368781,104.358447,2026-01-03,4.3691,314.59,134.59,Tenggara,3.1587,-3.1137
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,-4.368781,104.358447,2026-01-04,4.4898,314.46,134.46,Tenggara,3.0291,-2.9724
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,-4.368781,104.358447,2026-01-05,4.4982,315.43,135.43,Tenggara,2.9175,-2.9617
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,-4.368781,104.358447,2026-01-06,4.4477,310.33,130.33,Tenggara,3.1535,-2.6771
+16.08,Kabupaten Ogan Komering Ulu Timur,Sumatera Selatan,-4.368781,104.358447,2026-01-07,4.3523,310.95,130.95,Tenggara,3.2126,-2.7877
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,-4.532324,104.095362,2026-01-01,2.3779,323.57,143.57,Tenggara,0.9153,-1.2399
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,-4.532324,104.095362,2026-01-02,2.3718,316.6,136.6,Tenggara,0.9327,-0.9863
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,-4.532324,104.095362,2026-01-03,2.3895,309.21,129.21,Tenggara,1.1809,-0.9634
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,-4.532324,104.095362,2026-01-04,2.3303,303.6,123.6,Tenggara,1.5404,-1.0236
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,-4.532324,104.095362,2026-01-05,2.4455,312.72,132.72,Tenggara,1.0945,-1.0106
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,-4.532324,104.095362,2026-01-06,2.4438,312.65,132.65,Tenggara,1.078,-0.9931
+16.09,Kabupaten Ogan Komering Ulu Selatan,Sumatera Selatan,-4.532324,104.095362,2026-01-07,2.4624,308.18,128.18,Tenggara,0.9969,-0.7839
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,-3.260584,104.652535,2026-01-01,4.2123,312.08,132.08,Tenggara,3.3765,-3.0492
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,-3.260584,104.652535,2026-01-02,4.2493,312.94,132.94,Tenggara,3.125,-2.9083
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,-3.260584,104.652535,2026-01-03,4.1961,315.36,135.36,Tenggara,3.0007,-3.039
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,-3.260584,104.652535,2026-01-04,4.1586,316.08,136.08,Tenggara,3.0144,-3.1297
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,-3.260584,104.652535,2026-01-05,4.1845,315.33,135.33,Tenggara,3.0038,-3.0382
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,-3.260584,104.652535,2026-01-06,4.2491,312.55,132.55,Tenggara,3.0837,-2.8307
+16.10,Kabupaten Ogan Ilir,Sumatera Selatan,-3.260584,104.652535,2026-01-07,4.3046,313.74,133.74,Tenggara,3.1099,-2.9757
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,-3.609844,103.102764,2026-01-01,2.9071,288.33,108.33,Timur,2.7861,-0.9233
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,-3.609844,103.102764,2026-01-02,2.9347,283.14,103.14,Timur,2.9224,-0.6821
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,-3.609844,103.102764,2026-01-03,3.0318,286.7,106.7,Timur,2.9128,-0.8737
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,-3.609844,103.102764,2026-01-04,2.9693,286.79,106.79,Timur,2.5801,-0.7784
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,-3.609844,103.102764,2026-01-05,2.9751,289.56,109.56,Timur,2.3568,-0.8375
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,-3.609844,103.102764,2026-01-06,2.9853,290.52,110.52,Timur,2.2712,-0.8499
+16.11,Kabupaten Empat Lawang,Sumatera Selatan,-3.609844,103.102764,2026-01-07,3.0121,290.63,110.63,Timur,2.4249,-0.9129
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,-3.309874,103.884051,2026-01-01,4.0217,307.09,127.09,Tenggara,3.4523,-2.61
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,-3.309874,103.884051,2026-01-02,3.9264,309.17,129.17,Tenggara,3.0496,-2.4846
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,-3.309874,103.884051,2026-01-03,3.8979,306.81,126.81,Tenggara,3.3834,-2.5325
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,-3.309874,103.884051,2026-01-04,3.9513,307.75,127.75,Tenggara,3.3845,-2.6205
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,-3.309874,103.884051,2026-01-05,3.996,307.8,127.8,Tenggara,3.3115,-2.5687
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,-3.309874,103.884051,2026-01-06,4.0183,305.84,125.84,Tenggara,3.3789,-2.4404
+16.12,Kabupaten Penukal Abab Lematang Ilir,Sumatera Selatan,-3.309874,103.884051,2026-01-07,3.971,306.38,126.38,Tenggara,3.3193,-2.4452
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,-2.73469,102.901127,2026-01-01,3.5381,315.52,135.52,Tenggara,2.5668,-2.6141
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,-2.73469,102.901127,2026-01-02,3.4181,315.77,135.77,Tenggara,2.3788,-2.4436
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,-2.73469,102.901127,2026-01-03,3.4504,317.29,137.29,Tenggara,2.4804,-2.6867
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,-2.73469,102.901127,2026-01-04,3.5353,319.86,139.86,Tenggara,2.1851,-2.5908
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,-2.73469,102.901127,2026-01-05,3.4838,315.72,135.72,Tenggara,2.476,-2.5388
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,-2.73469,102.901127,2026-01-06,3.5888,316.42,136.42,Tenggara,2.4001,-2.522
+16.13,Kabupaten Musi Rawas Utara,Sumatera Selatan,-2.73469,102.901127,2026-01-07,3.5168,315.81,135.81,Tenggara,2.508,-2.5803
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,-4.439935,102.895202,2026-01-01,6.1808,304.59,124.59,Tenggara,5.6704,-3.9099
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,-4.439935,102.895202,2026-01-02,6.1245,305.42,125.42,Tenggara,5.5316,-3.9344
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,-4.439935,102.895202,2026-01-03,6.4333,306.32,126.32,Tenggara,5.2757,-3.8775
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,-4.439935,102.895202,2026-01-04,6.1924,304.91,124.91,Tenggara,5.5185,-3.8508
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,-4.439935,102.895202,2026-01-05,6.235,308.12,128.12,Tenggara,4.9432,-3.8786
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,-4.439935,102.895202,2026-01-06,6.1864,306.51,126.51,Tenggara,5.3121,-3.9319
+17.01,Kabupaten Bengkulu Selatan,Bengkulu,-4.439935,102.895202,2026-01-07,6.3744,305.96,125.96,Tenggara,5.2773,-3.8285
+17.02,Kabupaten Rejang Lebong,Bengkulu,-3.477964,102.531886,2026-01-01,3.4053,262.98,82.98,Timur,2.9959,0.3689
+17.02,Kabupaten Rejang Lebong,Bengkulu,-3.477964,102.531886,2026-01-02,3.3529,256.37,76.37,Timur,3.0622,0.7423
+17.02,Kabupaten Rejang Lebong,Bengkulu,-3.477964,102.531886,2026-01-03,3.3645,249.5,69.5,Timur,2.891,1.0808
+17.02,Kabupaten Rejang Lebong,Bengkulu,-3.477964,102.531886,2026-01-04,3.3988,251.56,71.56,Timur,2.9513,0.9838
+17.02,Kabupaten Rejang Lebong,Bengkulu,-3.477964,102.531886,2026-01-05,3.3077,255.03,75.03,Timur,3.2722,0.8751
+17.02,Kabupaten Rejang Lebong,Bengkulu,-3.477964,102.531886,2026-01-06,3.3891,252.53,72.53,Timur,3.2788,1.0317
+17.02,Kabupaten Rejang Lebong,Bengkulu,-3.477964,102.531886,2026-01-07,3.4512,257.76,77.76,Timur,2.9084,0.6309
+17.03,Kabupaten Bengkulu Utara,Bengkulu,-3.436858,102.201786,2026-01-01,3.4822,333.11,153.11,Tenggara,1.6826,-3.3183
+17.03,Kabupaten Bengkulu Utara,Bengkulu,-3.436858,102.201786,2026-01-02,3.5609,333.46,153.46,Tenggara,1.4374,-2.8785
+17.03,Kabupaten Bengkulu Utara,Bengkulu,-3.436858,102.201786,2026-01-03,3.6333,342.73,162.73,Selatan,0.8142,-2.6191
+17.03,Kabupaten Bengkulu Utara,Bengkulu,-3.436858,102.201786,2026-01-04,3.6406,339.44,159.44,Selatan,1.1505,-3.0668
+17.03,Kabupaten Bengkulu Utara,Bengkulu,-3.436858,102.201786,2026-01-05,3.6203,329.95,149.95,Tenggara,1.5345,-2.653
+17.03,Kabupaten Bengkulu Utara,Bengkulu,-3.436858,102.201786,2026-01-06,3.6855,330.63,150.63,Tenggara,1.5321,-2.722
+17.03,Kabupaten Bengkulu Utara,Bengkulu,-3.436858,102.201786,2026-01-07,3.6028,334.23,154.23,Tenggara,1.3173,-2.7287
+17.04,Kabupaten Kaur,Bengkulu,-4.75911,103.3491,2026-01-01,4.0776,323.65,143.65,Tenggara,2.7189,-3.6948
+17.04,Kabupaten Kaur,Bengkulu,-4.75911,103.3491,2026-01-02,4.157,322.45,142.45,Tenggara,2.7893,-3.6279
+17.04,Kabupaten Kaur,Bengkulu,-4.75911,103.3491,2026-01-03,4.0897,322.78,142.78,Tenggara,2.6773,-3.5244
+17.04,Kabupaten Kaur,Bengkulu,-4.75911,103.3491,2026-01-04,4.0642,327.4,147.4,Tenggara,2.2946,-3.5885
+17.04,Kabupaten Kaur,Bengkulu,-4.75911,103.3491,2026-01-05,4.1132,325.68,145.68,Tenggara,2.4564,-3.5986
+17.04,Kabupaten Kaur,Bengkulu,-4.75911,103.3491,2026-01-06,4.1186,325.5,145.5,Tenggara,2.4264,-3.5305
+17.04,Kabupaten Kaur,Bengkulu,-4.75911,103.3491,2026-01-07,4.0981,324.45,144.45,Tenggara,2.3961,-3.3529
+17.05,Kabupaten Seluma,Bengkulu,-4.07763,102.556254,2026-01-01,4.4804,305.77,125.77,Tenggara,3.8021,-2.7387
+17.05,Kabupaten Seluma,Bengkulu,-4.07763,102.556254,2026-01-02,4.5028,306.25,126.25,Tenggara,3.7777,-2.7695
+17.05,Kabupaten Seluma,Bengkulu,-4.07763,102.556254,2026-01-03,4.6055,308.96,128.96,Tenggara,3.289,-2.6595
+17.05,Kabupaten Seluma,Bengkulu,-4.07763,102.556254,2026-01-04,4.5659,304.93,124.93,Tenggara,3.7838,-2.6428
+17.05,Kabupaten Seluma,Bengkulu,-4.07763,102.556254,2026-01-05,4.6772,305.27,125.27,Tenggara,3.6225,-2.562
+17.05,Kabupaten Seluma,Bengkulu,-4.07763,102.556254,2026-01-06,4.5026,305.0,125.0,Tenggara,3.5336,-2.4739
+17.05,Kabupaten Seluma,Bengkulu,-4.07763,102.556254,2026-01-07,4.6118,306.23,126.23,Tenggara,3.424,-2.5091
+17.06,Kabupaten Mukomuko,Bengkulu,-2.552763,101.104214,2026-01-01,4.5361,327.93,147.93,Tenggara,2.6167,-4.1767
+17.06,Kabupaten Mukomuko,Bengkulu,-2.552763,101.104214,2026-01-02,4.4361,326.19,146.19,Tenggara,2.5875,-3.8644
+17.06,Kabupaten Mukomuko,Bengkulu,-2.552763,101.104214,2026-01-03,4.5394,330.84,150.84,Tenggara,2.0591,-3.6904
+17.06,Kabupaten Mukomuko,Bengkulu,-2.552763,101.104214,2026-01-04,4.5241,334.25,154.25,Tenggara,1.836,-3.8068
+17.06,Kabupaten Mukomuko,Bengkulu,-2.552763,101.104214,2026-01-05,4.5137,326.87,146.87,Tenggara,2.4128,-3.6965
+17.06,Kabupaten Mukomuko,Bengkulu,-2.552763,101.104214,2026-01-06,4.4925,328.51,148.51,Tenggara,2.3478,-3.833
+17.06,Kabupaten Mukomuko,Bengkulu,-2.552763,101.104214,2026-01-07,4.5021,327.43,147.43,Tenggara,2.4084,-3.7707
+17.07,Kabupaten Lebong,Bengkulu,-3.157449,102.182847,2026-01-01,2.6555,156.61,336.61,Barat Laut,-0.3332,0.7703
+17.07,Kabupaten Lebong,Bengkulu,-3.157449,102.182847,2026-01-02,2.6455,104.35,284.35,Barat,-1.051,0.2689
+17.07,Kabupaten Lebong,Bengkulu,-3.157449,102.182847,2026-01-03,2.6374,79.33,259.33,Barat,-0.9135,-0.1721
+17.07,Kabupaten Lebong,Bengkulu,-3.157449,102.182847,2026-01-04,2.7181,72.89,252.89,Barat,-1.1951,-0.3678
+17.07,Kabupaten Lebong,Bengkulu,-3.157449,102.182847,2026-01-05,2.6586,75.89,255.89,Barat,-1.3847,-0.348
+17.07,Kabupaten Lebong,Bengkulu,-3.157449,102.182847,2026-01-06,2.6313,70.42,250.42,Barat,-1.3697,-0.4872
+17.07,Kabupaten Lebong,Bengkulu,-3.157449,102.182847,2026-01-07,2.629,53.65,233.65,Barat Daya,-0.6115,-0.45
+17.08,Kabupaten Kepahiang,Bengkulu,-3.625109,102.556345,2026-01-01,3.5822,276.28,96.28,Timur,3.909,-0.4302
+17.08,Kabupaten Kepahiang,Bengkulu,-3.625109,102.556345,2026-01-02,3.6471,275.19,95.19,Timur,3.7547,-0.3413
+17.08,Kabupaten Kepahiang,Bengkulu,-3.625109,102.556345,2026-01-03,3.6334,275.29,95.29,Timur,3.6338,-0.3365
+17.08,Kabupaten Kepahiang,Bengkulu,-3.625109,102.556345,2026-01-04,3.6596,276.7,96.7,Timur,3.4868,-0.4098
+17.08,Kabupaten Kepahiang,Bengkulu,-3.625109,102.556345,2026-01-05,3.5408,277.06,97.06,Timur,3.5721,-0.4424
+17.08,Kabupaten Kepahiang,Bengkulu,-3.625109,102.556345,2026-01-06,3.6785,275.35,95.35,Timur,3.6172,-0.3388
+17.08,Kabupaten Kepahiang,Bengkulu,-3.625109,102.556345,2026-01-07,3.63,276.57,96.57,Timur,3.4309,-0.3949
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,-3.772855,102.38999,2026-01-01,3.5059,333.92,153.92,Tenggara,1.4727,-3.0084
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,-3.772855,102.38999,2026-01-02,3.4029,340.08,160.08,Selatan,1.0638,-2.9355
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,-3.772855,102.38999,2026-01-03,3.4691,344.89,164.89,Selatan,0.7297,-2.7028
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,-3.772855,102.38999,2026-01-04,3.4893,339.01,159.01,Selatan,1.0154,-2.6466
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,-3.772855,102.38999,2026-01-05,3.4161,343.54,163.54,Selatan,0.6699,-2.2671
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,-3.772855,102.38999,2026-01-06,3.3922,343.85,163.85,Selatan,0.6622,-2.2865
+17.09,Kabupaten Bengkulu Tengah,Bengkulu,-3.772855,102.38999,2026-01-07,3.538,344.53,164.53,Selatan,0.5382,-1.9442
+18.01,Kabupaten Lampung Selatan,Lampung,-5.717676,105.585348,2026-01-01,5.4433,276.16,96.16,Timur,3.3245,-0.3587
+18.01,Kabupaten Lampung Selatan,Lampung,-5.717676,105.585348,2026-01-02,5.3805,254.7,74.7,Timur,3.813,1.0431
+18.01,Kabupaten Lampung Selatan,Lampung,-5.717676,105.585348,2026-01-03,5.4364,249.95,69.95,Timur,3.8578,1.4078
+18.01,Kabupaten Lampung Selatan,Lampung,-5.717676,105.585348,2026-01-04,5.6224,252.98,72.98,Timur,4.1539,1.2717
+18.01,Kabupaten Lampung Selatan,Lampung,-5.717676,105.585348,2026-01-05,5.6056,248.4,68.4,Timur,4.1004,1.6235
+18.01,Kabupaten Lampung Selatan,Lampung,-5.717676,105.585348,2026-01-06,5.5593,249.11,69.11,Timur,3.7062,1.4148
+18.01,Kabupaten Lampung Selatan,Lampung,-5.717676,105.585348,2026-01-07,5.5867,250.15,70.15,Timur,3.6186,1.3066
+18.02,Kabupaten Lampung Tengah,Lampung,-4.977247,105.21014,2026-01-01,4.5213,312.74,132.74,Tenggara,3.5479,-3.2788
+18.02,Kabupaten Lampung Tengah,Lampung,-4.977247,105.21014,2026-01-02,4.4192,308.78,128.78,Tenggara,3.1387,-2.5217
+18.02,Kabupaten Lampung Tengah,Lampung,-4.977247,105.21014,2026-01-03,4.4674,302.31,122.31,Tenggara,2.839,-1.7952
+18.02,Kabupaten Lampung Tengah,Lampung,-4.977247,105.21014,2026-01-04,4.5264,299.37,119.37,Tenggara,3.4319,-1.9317
+18.02,Kabupaten Lampung Tengah,Lampung,-4.977247,105.21014,2026-01-05,4.4789,298.52,118.52,Tenggara,3.2681,-1.7758
+18.02,Kabupaten Lampung Tengah,Lampung,-4.977247,105.21014,2026-01-06,4.4864,297.19,117.19,Tenggara,3.1478,-1.6167
+18.02,Kabupaten Lampung Tengah,Lampung,-4.977247,105.21014,2026-01-07,4.5457,292.85,112.85,Tenggara,3.4699,-1.4624
+18.03,Kabupaten Lampung Utara,Lampung,-4.82919,104.887445,2026-01-01,4.8116,319.79,139.79,Tenggara,3.5304,-4.1763
+18.03,Kabupaten Lampung Utara,Lampung,-4.82919,104.887445,2026-01-02,4.6886,318.97,138.97,Tenggara,3.069,-3.527
+18.03,Kabupaten Lampung Utara,Lampung,-4.82919,104.887445,2026-01-03,4.6258,326.78,146.78,Tenggara,2.1951,-3.3523
+18.03,Kabupaten Lampung Utara,Lampung,-4.82919,104.887445,2026-01-04,4.7417,316.33,136.33,Tenggara,2.877,-3.0134
+18.03,Kabupaten Lampung Utara,Lampung,-4.82919,104.887445,2026-01-05,4.7348,322.43,142.43,Tenggara,2.5396,-3.3014
+18.03,Kabupaten Lampung Utara,Lampung,-4.82919,104.887445,2026-01-06,4.7167,317.94,137.94,Tenggara,2.7995,-3.1022
+18.03,Kabupaten Lampung Utara,Lampung,-4.82919,104.887445,2026-01-07,4.7823,310.47,130.47,Tenggara,3.0462,-2.5988
+18.04,Kabupaten Lampung Barat,Lampung,-5.018975,104.060763,2026-01-01,3.338,294.3,114.3,Tenggara,3.1396,-1.4179
+18.04,Kabupaten Lampung Barat,Lampung,-5.018975,104.060763,2026-01-02,3.3464,287.18,107.18,Timur,3.0106,-0.9308
+18.04,Kabupaten Lampung Barat,Lampung,-5.018975,104.060763,2026-01-03,3.3626,277.68,97.68,Timur,3.4707,-0.4682
+18.04,Kabupaten Lampung Barat,Lampung,-5.018975,104.060763,2026-01-04,3.4186,278.68,98.68,Timur,3.2648,-0.4985
+18.04,Kabupaten Lampung Barat,Lampung,-5.018975,104.060763,2026-01-05,3.3966,274.08,94.08,Timur,3.1012,-0.2214
+18.04,Kabupaten Lampung Barat,Lampung,-5.018975,104.060763,2026-01-06,3.4306,274.01,94.01,Timur,3.0892,-0.2168
+18.04,Kabupaten Lampung Barat,Lampung,-5.018975,104.060763,2026-01-07,3.4644,271.52,91.52,Timur,2.9295,-0.0776
+18.05,Kabupaten Tulang Bawang,Lampung,-4.494997,105.220212,2026-01-01,4.7478,300.92,120.92,Tenggara,4.1939,-2.5124
+18.05,Kabupaten Tulang Bawang,Lampung,-4.494997,105.220212,2026-01-02,4.5826,291.79,111.79,Timur,3.9762,-1.5896
+18.05,Kabupaten Tulang Bawang,Lampung,-4.494997,105.220212,2026-01-03,4.6914,293.42,113.42,Tenggara,3.355,-1.4535
+18.05,Kabupaten Tulang Bawang,Lampung,-4.494997,105.220212,2026-01-04,4.6724,289.85,109.85,Timur,3.6554,-1.3198
+18.05,Kabupaten Tulang Bawang,Lampung,-4.494997,105.220212,2026-01-05,4.5564,288.6,108.6,Timur,3.4908,-1.175
+18.05,Kabupaten Tulang Bawang,Lampung,-4.494997,105.220212,2026-01-06,4.7011,291.11,111.11,Timur,3.3806,-1.3053
+18.05,Kabupaten Tulang Bawang,Lampung,-4.494997,105.220212,2026-01-07,4.6756,284.16,104.16,Timur,3.5623,-0.899
+18.06,Kabupaten Tanggamus,Lampung,-5.480675,104.6823,2026-01-01,3.1526,273.38,93.38,Timur,2.6572,-0.157
+18.06,Kabupaten Tanggamus,Lampung,-5.480675,104.6823,2026-01-02,3.2219,267.45,87.45,Timur,2.6887,0.1196
+18.06,Kabupaten Tanggamus,Lampung,-5.480675,104.6823,2026-01-03,3.2315,265.29,85.29,Timur,3.0332,0.2499
+18.06,Kabupaten Tanggamus,Lampung,-5.480675,104.6823,2026-01-04,3.3828,264.03,84.03,Timur,2.8549,0.2988
+18.06,Kabupaten Tanggamus,Lampung,-5.480675,104.6823,2026-01-05,3.2246,262.21,82.21,Timur,2.6146,0.3576
+18.06,Kabupaten Tanggamus,Lampung,-5.480675,104.6823,2026-01-06,3.3205,262.04,82.04,Timur,2.206,0.3083
+18.06,Kabupaten Tanggamus,Lampung,-5.480675,104.6823,2026-01-07,3.2379,262.07,82.07,Timur,2.6714,0.3722
+18.07,Kabupaten Lampung Timur,Lampung,-5.048183,105.528255,2026-01-01,4.5547,303.89,123.89,Tenggara,4.1219,-2.7689
+18.07,Kabupaten Lampung Timur,Lampung,-5.048183,105.528255,2026-01-02,4.4323,298.37,118.37,Tenggara,3.6214,-1.9556
+18.07,Kabupaten Lampung Timur,Lampung,-5.048183,105.528255,2026-01-03,4.5163,290.82,110.82,Timur,3.2286,-1.2276
+18.07,Kabupaten Lampung Timur,Lampung,-5.048183,105.528255,2026-01-04,4.456,290.37,110.37,Timur,3.5418,-1.315
+18.07,Kabupaten Lampung Timur,Lampung,-5.048183,105.528255,2026-01-05,4.4966,285.69,105.69,Timur,3.2493,-0.9127
+18.07,Kabupaten Lampung Timur,Lampung,-5.048183,105.528255,2026-01-06,4.5034,281.43,101.43,Timur,3.5382,-0.7157
+18.07,Kabupaten Lampung Timur,Lampung,-5.048183,105.528255,2026-01-07,4.4404,280.52,100.52,Timur,3.5869,-0.666
+18.08,Kabupaten Way Kanan,Lampung,-4.506182,104.511314,2026-01-01,4.7428,312.98,132.98,Tenggara,3.6368,-3.3885
+18.08,Kabupaten Way Kanan,Lampung,-4.506182,104.511314,2026-01-02,4.5425,312.55,132.55,Tenggara,3.0913,-2.8372
+18.08,Kabupaten Way Kanan,Lampung,-4.506182,104.511314,2026-01-03,4.6077,316.17,136.17,Tenggara,2.4561,-2.5589
+18.08,Kabupaten Way Kanan,Lampung,-4.506182,104.511314,2026-01-04,4.6035,308.62,128.62,Tenggara,2.8994,-2.316
+18.08,Kabupaten Way Kanan,Lampung,-4.506182,104.511314,2026-01-05,4.6271,305.71,125.71,Tenggara,2.7953,-2.0097
+18.08,Kabupaten Way Kanan,Lampung,-4.506182,104.511314,2026-01-06,4.6391,302.73,122.73,Tenggara,3.1908,-2.0507
+18.08,Kabupaten Way Kanan,Lampung,-4.506182,104.511314,2026-01-07,4.6472,302.24,122.24,Tenggara,3.0605,-1.9303
+18.09,Kabupaten Pesawaran,Lampung,-5.397533,105.070108,2026-01-01,3.3653,200.3,20.3,Utara,0.3806,1.0287
+18.09,Kabupaten Pesawaran,Lampung,-5.397533,105.070108,2026-01-02,3.4863,195.03,15.03,Utara,0.5247,1.9538
+18.09,Kabupaten Pesawaran,Lampung,-5.397533,105.070108,2026-01-03,3.5324,202.12,22.12,Utara,0.8957,2.2041
+18.09,Kabupaten Pesawaran,Lampung,-5.397533,105.070108,2026-01-04,3.5705,201.4,21.4,Utara,0.8791,2.2437
+18.09,Kabupaten Pesawaran,Lampung,-5.397533,105.070108,2026-01-05,3.4405,204.27,24.27,Timur Laut,1.0682,2.3692
+18.09,Kabupaten Pesawaran,Lampung,-5.397533,105.070108,2026-01-06,3.5835,199.41,19.41,Utara,0.7629,2.1654
+18.09,Kabupaten Pesawaran,Lampung,-5.397533,105.070108,2026-01-07,3.5149,191.43,11.43,Utara,0.4436,2.1938
+18.10,Kabupaten Pringsewu,Lampung,-5.344242,105.006402,2026-01-01,3.4578,161.86,341.86,Utara,-0.5196,1.5858
+18.10,Kabupaten Pringsewu,Lampung,-5.344242,105.006402,2026-01-02,3.6459,163.97,343.97,Utara,-0.6296,2.1915
+18.10,Kabupaten Pringsewu,Lampung,-5.344242,105.006402,2026-01-03,3.5622,186.03,6.03,Utara,0.2591,2.4539
+18.10,Kabupaten Pringsewu,Lampung,-5.344242,105.006402,2026-01-04,3.5933,185.22,5.22,Utara,0.2362,2.5837
+18.10,Kabupaten Pringsewu,Lampung,-5.344242,105.006402,2026-01-05,3.588,191.95,11.95,Utara,0.5091,2.4054
+18.10,Kabupaten Pringsewu,Lampung,-5.344242,105.006402,2026-01-06,3.5673,179.38,359.38,Utara,-0.0248,2.3002
+18.10,Kabupaten Pringsewu,Lampung,-5.344242,105.006402,2026-01-07,3.589,180.61,0.61,Utara,0.0255,2.381
+18.11,Kabupaten Mesuji,Lampung,-3.873163,105.427879,2026-01-01,4.4946,307.14,127.14,Tenggara,3.85,-2.9163
+18.11,Kabupaten Mesuji,Lampung,-3.873163,105.427879,2026-01-02,4.3744,304.47,124.47,Tenggara,3.4857,-2.3933
+18.11,Kabupaten Mesuji,Lampung,-3.873163,105.427879,2026-01-03,4.5699,303.27,123.27,Tenggara,3.4654,-2.2741
+18.11,Kabupaten Mesuji,Lampung,-3.873163,105.427879,2026-01-04,4.4196,302.34,122.34,Tenggara,3.653,-2.3128
+18.11,Kabupaten Mesuji,Lampung,-3.873163,105.427879,2026-01-05,4.5147,298.9,118.9,Tenggara,3.4321,-1.8947
+18.11,Kabupaten Mesuji,Lampung,-3.873163,105.427879,2026-01-06,4.543,296.45,116.45,Tenggara,3.4215,-1.7019
+18.11,Kabupaten Mesuji,Lampung,-3.873163,105.427879,2026-01-07,4.6833,294.85,114.85,Tenggara,3.7491,-1.736
+18.12,Kabupaten Tulang Bawang Barat,Lampung,-4.499407,105.1199,2026-01-01,4.8174,308.42,128.42,Tenggara,3.8506,-3.0544
+18.12,Kabupaten Tulang Bawang Barat,Lampung,-4.499407,105.1199,2026-01-02,4.6506,302.78,122.78,Tenggara,3.7496,-2.4146
+18.12,Kabupaten Tulang Bawang Barat,Lampung,-4.499407,105.1199,2026-01-03,4.6448,304.24,124.24,Tenggara,3.1185,-2.1224
+18.12,Kabupaten Tulang Bawang Barat,Lampung,-4.499407,105.1199,2026-01-04,4.6848,305.34,125.34,Tenggara,3.2389,-2.2967
+18.12,Kabupaten Tulang Bawang Barat,Lampung,-4.499407,105.1199,2026-01-05,4.6982,304.79,124.79,Tenggara,3.1586,-2.1943
+18.12,Kabupaten Tulang Bawang Barat,Lampung,-4.499407,105.1199,2026-01-06,4.7048,303.77,123.77,Tenggara,3.1749,-2.1228
+18.12,Kabupaten Tulang Bawang Barat,Lampung,-4.499407,105.1199,2026-01-07,4.7443,298.87,118.87,Tenggara,3.4702,-1.9133
+18.13,Kabupaten Pesisir Barat,Lampung,-5.188425,103.934584,2026-01-01,5.035,306.05,126.05,Tenggara,4.509,-3.2819
+18.13,Kabupaten Pesisir Barat,Lampung,-5.188425,103.934584,2026-01-02,5.1086,307.01,127.01,Tenggara,4.0942,-3.0867
+18.13,Kabupaten Pesisir Barat,Lampung,-5.188425,103.934584,2026-01-03,4.9235,305.43,125.43,Tenggara,4.2379,-3.0149
+18.13,Kabupaten Pesisir Barat,Lampung,-5.188425,103.934584,2026-01-04,5.078,305.74,125.74,Tenggara,4.1983,-3.0215
+18.13,Kabupaten Pesisir Barat,Lampung,-5.188425,103.934584,2026-01-05,5.0025,307.17,127.17,Tenggara,3.8637,-2.9299
+18.13,Kabupaten Pesisir Barat,Lampung,-5.188425,103.934584,2026-01-06,5.0595,306.16,126.16,Tenggara,3.9078,-2.856
+18.13,Kabupaten Pesisir Barat,Lampung,-5.188425,103.934584,2026-01-07,5.1259,304.82,124.82,Tenggara,3.9831,-2.7708
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,-1.887311,106.104827,2026-01-01,5.0774,319.85,139.85,Tenggara,3.481,-4.1267
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,-1.887311,106.104827,2026-01-02,4.9598,315.97,135.97,Tenggara,3.6278,-3.753
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,-1.887311,106.104827,2026-01-03,5.0632,315.57,135.57,Tenggara,3.5061,-3.577
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,-1.887311,106.104827,2026-01-04,4.8764,315.85,135.85,Tenggara,3.4836,-3.5886
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,-1.887311,106.104827,2026-01-05,5.0208,316.67,136.67,Tenggara,3.4274,-3.6327
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,-1.887311,106.104827,2026-01-06,4.8703,318.68,138.68,Tenggara,3.2331,-3.6774
+19.01,Kabupaten Bangka,Kepulauan Bangka Belitung,-1.887311,106.104827,2026-01-07,4.9426,319.66,139.66,Tenggara,3.1393,-3.6962
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,-2.742308,107.654315,2026-01-01,5.5918,314.24,134.24,Tenggara,4.5623,-4.4426
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,-2.742308,107.654315,2026-01-02,5.5748,311.06,131.06,Tenggara,4.6593,-4.0588
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,-2.742308,107.654315,2026-01-03,5.6752,311.35,131.35,Tenggara,4.3382,-3.8184
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,-2.742308,107.654315,2026-01-04,5.6452,312.35,132.35,Tenggara,4.3027,-3.9226
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,-2.742308,107.654315,2026-01-05,5.641,310.49,130.49,Tenggara,4.397,-3.7545
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,-2.742308,107.654315,2026-01-06,5.6095,309.35,129.35,Tenggara,4.3993,-3.6076
+19.02,Kabupaten Belitung,Kepulauan Bangka Belitung,-2.742308,107.654315,2026-01-07,5.6954,307.89,127.89,Tenggara,4.3206,-3.3618
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,-3.019747,106.511747,2026-01-01,4.0507,315.5,135.5,Tenggara,3.1492,-3.205
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,-3.019747,106.511747,2026-01-02,4.0253,309.58,129.58,Tenggara,3.1587,-2.6109
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,-3.019747,106.511747,2026-01-03,4.159,310.72,130.72,Tenggara,2.9026,-2.4985
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,-3.019747,106.511747,2026-01-04,4.1024,309.82,129.82,Tenggara,2.9859,-2.49
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,-3.019747,106.511747,2026-01-05,4.1377,310.97,130.97,Tenggara,2.8884,-2.5082
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,-3.019747,106.511747,2026-01-06,4.1222,308.4,128.4,Tenggara,2.8253,-2.2394
+19.03,Kabupaten Bangka Selatan,Kepulauan Bangka Belitung,-3.019747,106.511747,2026-01-07,4.1751,304.55,124.55,Tenggara,2.8692,-1.9756
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,-2.515349,106.415894,2026-01-01,5.0071,306.97,126.97,Tenggara,4.2102,-3.1695
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,-2.515349,106.415894,2026-01-02,4.8871,302.95,122.95,Tenggara,4.1817,-2.7104
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,-2.515349,106.415894,2026-01-03,4.9667,304.32,124.32,Tenggara,4.0433,-2.7605
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,-2.515349,106.415894,2026-01-04,5.0648,300.31,120.31,Tenggara,4.0354,-2.3587
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,-2.515349,106.415894,2026-01-05,4.9158,301.3,121.3,Tenggara,4.135,-2.5143
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,-2.515349,106.415894,2026-01-06,4.9403,300.49,120.49,Tenggara,3.9512,-2.3268
+19.04,Kabupaten Bangka Tengah,Kepulauan Bangka Belitung,-2.515349,106.415894,2026-01-07,4.9733,299.49,119.49,Tenggara,3.803,-2.1506
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,-2.05861,105.201381,2026-01-01,4.9648,330.72,150.72,Tenggara,2.6535,-4.7316
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,-2.05861,105.201381,2026-01-02,5.0001,329.32,149.32,Tenggara,2.6466,-4.4616
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,-2.05861,105.201381,2026-01-03,5.0792,332.41,152.41,Tenggara,2.3981,-4.5881
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,-2.05861,105.201381,2026-01-04,5.0433,332.13,152.13,Tenggara,2.4542,-4.6403
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,-2.05861,105.201381,2026-01-05,5.0329,333.2,153.2,Tenggara,2.2793,-4.5129
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,-2.05861,105.201381,2026-01-06,5.2027,330.79,150.79,Tenggara,2.4682,-4.4148
+19.05,Kabupaten Bangka Barat,Kepulauan Bangka Belitung,-2.05861,105.201381,2026-01-07,5.1042,331.0,151.0,Tenggara,2.4433,-4.408
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,-2.883346,108.239304,2026-01-01,4.3473,301.3,121.3,Tenggara,3.6709,-2.2318
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,-2.883346,108.239304,2026-01-02,4.3434,295.34,115.34,Tenggara,4.0278,-1.9073
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,-2.883346,108.239304,2026-01-03,4.2594,294.41,114.41,Tenggara,3.4945,-1.5856
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,-2.883346,108.239304,2026-01-04,4.3948,292.61,112.61,Tenggara,3.6135,-1.5049
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,-2.883346,108.239304,2026-01-05,4.4011,292.24,112.24,Timur,3.7362,-1.5276
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,-2.883346,108.239304,2026-01-06,4.3424,291.16,111.16,Timur,3.7781,-1.4627
+19.06,Kabupaten Belitung Timur,Kepulauan Bangka Belitung,-2.883346,108.239304,2026-01-07,4.4275,287.12,107.12,Timur,3.7653,-1.1601
+21.01,Kabupaten Bintan,Kepulauan Riau,1.086704,104.502145,2026-01-01,4.8607,359.41,179.41,Selatan,0.0541,-5.2818
+21.01,Kabupaten Bintan,Kepulauan Riau,1.086704,104.502145,2026-01-02,4.9566,356.98,176.98,Selatan,0.2701,-5.1245
+21.01,Kabupaten Bintan,Kepulauan Riau,1.086704,104.502145,2026-01-03,4.9848,1.35,181.35,Selatan,-0.1246,-5.2896
+21.01,Kabupaten Bintan,Kepulauan Riau,1.086704,104.502145,2026-01-04,5.0932,1.24,181.24,Selatan,-0.1165,-5.3926
+21.01,Kabupaten Bintan,Kepulauan Riau,1.086704,104.502145,2026-01-05,5.0045,3.36,183.36,Selatan,-0.308,-5.2464
+21.01,Kabupaten Bintan,Kepulauan Riau,1.086704,104.502145,2026-01-06,4.9107,2.98,182.98,Selatan,-0.2746,-5.2798
+21.01,Kabupaten Bintan,Kepulauan Riau,1.086704,104.502145,2026-01-07,5.1205,3.04,183.04,Selatan,-0.2734,-5.1508
+21.02,Kabupaten Karimun,Kepulauan Riau,1.032978,103.375781,2026-01-01,4.8732,3.73,183.73,Selatan,-0.3133,-4.8106
+21.02,Kabupaten Karimun,Kepulauan Riau,1.032978,103.375781,2026-01-02,4.9363,6.29,186.29,Selatan,-0.557,-5.0536
+21.02,Kabupaten Karimun,Kepulauan Riau,1.032978,103.375781,2026-01-03,4.9548,3.51,183.51,Selatan,-0.3238,-5.2754
+21.02,Kabupaten Karimun,Kepulauan Riau,1.032978,103.375781,2026-01-04,5.1223,6.49,186.49,Selatan,-0.5561,-4.8881
+21.02,Kabupaten Karimun,Kepulauan Riau,1.032978,103.375781,2026-01-05,5.1048,5.94,185.94,Selatan,-0.5144,-4.9401
+21.02,Kabupaten Karimun,Kepulauan Riau,1.032978,103.375781,2026-01-06,4.9894,6.93,186.93,Selatan,-0.5942,-4.8903
+21.02,Kabupaten Karimun,Kepulauan Riau,1.032978,103.375781,2026-01-07,5.1544,7.36,187.36,Selatan,-0.6377,-4.937
+21.03,Kabupaten Natuna,Kepulauan Riau,3.923444,108.336932,2026-01-01,4.3908,6.72,186.72,Selatan,-0.541,-4.59
+21.03,Kabupaten Natuna,Kepulauan Riau,3.923444,108.336932,2026-01-02,4.3241,7.07,187.07,Selatan,-0.5528,-4.4579
+21.03,Kabupaten Natuna,Kepulauan Riau,3.923444,108.336932,2026-01-03,4.3538,8.97,188.97,Selatan,-0.6598,-4.1802
+21.03,Kabupaten Natuna,Kepulauan Riau,3.923444,108.336932,2026-01-04,4.3857,8.88,188.88,Selatan,-0.6785,-4.3436
+21.03,Kabupaten Natuna,Kepulauan Riau,3.923444,108.336932,2026-01-05,4.4567,9.15,189.15,Selatan,-0.6996,-4.3424
+21.03,Kabupaten Natuna,Kepulauan Riau,3.923444,108.336932,2026-01-06,4.3444,9.61,189.61,Selatan,-0.7493,-4.4241
+21.03,Kabupaten Natuna,Kepulauan Riau,3.923444,108.336932,2026-01-07,4.4632,9.07,189.07,Selatan,-0.7062,-4.4236
+21.04,Kabupaten Lingga,Kepulauan Riau,-0.209993,104.604659,2026-01-01,3.486,344.0,164.0,Selatan,1.1013,-3.8409
+21.04,Kabupaten Lingga,Kepulauan Riau,-0.209993,104.604659,2026-01-02,3.4334,342.2,162.2,Selatan,1.2207,-3.8017
+21.04,Kabupaten Lingga,Kepulauan Riau,-0.209993,104.604659,2026-01-03,3.54,344.56,164.56,Selatan,1.0553,-3.8197
+21.04,Kabupaten Lingga,Kepulauan Riau,-0.209993,104.604659,2026-01-04,3.5817,344.9,164.9,Selatan,1.0378,-3.8475
+21.04,Kabupaten Lingga,Kepulauan Riau,-0.209993,104.604659,2026-01-05,3.4967,345.06,165.06,Selatan,1.0786,-4.0426
+21.04,Kabupaten Lingga,Kepulauan Riau,-0.209993,104.604659,2026-01-06,3.4608,347.64,167.64,Selatan,0.8826,-4.0268
+21.04,Kabupaten Lingga,Kepulauan Riau,-0.209993,104.604659,2026-01-07,3.6179,349.58,169.58,Selatan,0.7268,-3.9543
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,3.214546,106.248702,2026-01-01,4.7177,6.91,186.91,Selatan,-0.6013,-4.9596
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,3.214546,106.248702,2026-01-02,4.698,12.73,192.73,Selatan,-1.1333,-5.016
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,3.214546,106.248702,2026-01-03,4.8364,15.05,195.05,Selatan,-1.3106,-4.8741
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,3.214546,106.248702,2026-01-04,4.8663,15.32,195.32,Selatan,-1.3584,-4.9597
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,3.214546,106.248702,2026-01-05,4.8675,13.46,193.46,Selatan,-1.1682,-4.8827
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,3.214546,106.248702,2026-01-06,4.8811,13.12,193.12,Selatan,-1.1077,-4.7536
+21.05,Kabupaten Kepulauan Anambas,Kepulauan Riau,3.214546,106.248702,2026-01-07,4.8607,12.61,192.61,Selatan,-1.0524,-4.7025
